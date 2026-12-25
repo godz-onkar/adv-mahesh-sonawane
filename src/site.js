@@ -1,10 +1,21 @@
 (() => {
   const $$ = (q, el = document) => [...el.querySelectorAll(q)];
 
-  // Remember the reader's language for the next visit to the start page.
-  $$('[data-lang]').forEach((a) => a.addEventListener('click', () => {
-    try { localStorage.setItem('lang', a.dataset.lang); } catch (e) {}
-  }));
+  // Remember the reader's language for the next visit.
+  const remember = (lang) => { try { localStorage.setItem('lang', lang); } catch (e) {} };
+  $$('[data-lang]').forEach((a) => a.addEventListener('click', () => remember(a.dataset.lang)));
+
+  // Language pop-up on the main address. It never blocks the page: choosing Marathi or closing it just hides it.
+  const popup = document.querySelector('.popup');
+  if (popup) {
+    let chosen = null;
+    try { chosen = localStorage.getItem('lang'); } catch (e) {}
+    popup.hidden = Boolean(chosen) && !/choose/.test(location.search);
+    const stay = (e) => { e.preventDefault(); remember('mr'); popup.hidden = true; };
+    popup.querySelector('[data-lang=mr]').addEventListener('click', stay);
+    popup.querySelector('.close').addEventListener('click', stay);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !popup.hidden) stay(e); });
+  }
 
   // Contact clicks are pushed to dataLayer, ready for Tag Manager. Nothing is sent anywhere on its own.
   const track = (method) => (window.dataLayer = window.dataLayer || []).push({

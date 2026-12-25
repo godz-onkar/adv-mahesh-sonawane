@@ -1,6 +1,6 @@
 // Builds the website into docs/. Run: node src/build.mjs
 // Text lives in content.json, settings in site.config.json, looks in style.css.
-import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, cpSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -11,7 +11,7 @@ const json = (f) => JSON.parse(readFileSync(join(SRC, f), 'utf8'));
 const C = json('content.json');
 const S = json('site.config.json');
 const LANGS = ['mr', 'hi', 'en'];
-const LANG_NAMES = [['मराठी', 'मराठीत वाचा'], ['हिंदी', 'हिंदी में पढ़ें'], ['English', 'Read in English']];
+const LANG_NAMES = ['मराठी', 'हिंदी', 'English'];
 
 const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const each = (list, fn) => list.map(fn).join('');
@@ -53,13 +53,14 @@ ${alt}
 </head>`;
 }
 
-function page(i, svc) {
+// front: the Marathi homepage served at the site's main address, with the language pop-up.
+function page(i, svc, front = false) {
   const lang = LANGS[i];
   const t = Object.fromEntries(Object.entries(C.text).map(([k, x]) => [k, esc(x[i])]));
   const raw = (k) => C.text[k][i];
   const T = (x) => esc(x[i]);
-  const root = svc ? '../../' : '../';
-  const home = svc ? '../' : './';
+  const root = front ? './' : svc ? '../../' : '../';
+  const home = front ? `./${lang}/` : svc ? '../' : './';
   const n = svc ? C.services.indexOf(svc) : -1;
   const topic = svc ? C.topics[n][i] : '';
   const about = (x) => [`नमस्कार, मला "${x}" याबद्दल बोलायचे आहे.`, `नमस्ते, मुझे "${x}" के बारे में बात करनी है।`, `Hello, I would like to speak about: ${x}.`][i];
@@ -71,7 +72,7 @@ function page(i, svc) {
   const nav = svc
     ? [['navDo', 'do'], ['navStep', 'steps'], ['navCost', 'cost'], ['navQ', 'ask'], ['navOffice', 'office']]
     : [['navWork', 'services'], ...(S.showReviews ? [['navReviews', 'reviews']] : []), ['navAbout', 'about'], ['navQ', 'questions'], ['navOffice', 'office']];
-  const switcher = `<div class="lang" role="group" aria-label="भाषा / Language">${each(LANGS, (l, k) => `<a lang="${l}" hreflang="${l}" data-lang="${l}" href="${root}${l}/${svc ? svc.id + '/' : ''}"${k === i ? ' aria-current="true"' : ''}>${LANG_NAMES[k][0]}</a>`)}</div>`;
+  const switcher = `<div class="lang" role="group" aria-label="भाषा / Language">${each(LANGS, (l, k) => `<a lang="${l}" hreflang="${l}" data-lang="${l}" href="${root}${l}/${svc ? svc.id + '/' : ''}"${k === i ? ' aria-current="true"' : ''}>${LANG_NAMES[k]}</a>`)}</div>`;
 
   const band = (lineText) => `<div class="band">
     <div><p class="band-line">${lineText}</p><p>${t.hours}</p></div>
@@ -209,7 +210,7 @@ ${S.showReviews && svc.quote ? `
 
   return `${head({ lang, title, desc, root, path: svc ? svc.id + '/' : '' })}
 <body data-page="${svc ? svc.id : 'home'}">
-${hero}
+${front ? popup() : ''}${hero}
 <main>
 ${svc ? serviceMain() : homeMain()}
 
@@ -243,29 +244,21 @@ ${svc ? `
 `.replace(/\n{3,}/g, '\n\n');
 }
 
-function chooser() {
-  const ask = [['mr', 'माहिती कोणत्या भाषेत वाचायची आहे?'], ['hi', 'जानकारी किस भाषा में पढ़नी है?'], ['en', 'Which language would you like to read in?']];
-  const notice = [['mr', 'बार कौन्सिलच्या नियमांनुसार वकील जाहिरात करू शकत नाहीत. भाषा निवडून तुम्ही स्वतःहून ही माहिती पाहत आहात.'], ['hi', 'बार काउंसिल के नियमों के अनुसार वकील विज्ञापन नहीं कर सकते। भाषा चुनकर आप अपनी इच्छा से यह जानकारी देख रहे हैं।'], ['en', 'Bar Council rules do not let advocates advertise. By choosing a language you are viewing this information of your own accord.']];
-  return `${head({ lang: 'mr', title: `${C.text.name[0]} | ${C.text.name[2]}`, desc: `${C.text.role[0]}. ${C.text.role[2]}.`, root: './', path: '' })}
-<body class="choose">
-<script>try{var l=localStorage.getItem('lang');if(/^(mr|hi|en)$/.test(l)&&!/choose/.test(location.search))location.replace('./'+l+'/')}catch(e){}</script>
-<main>
-  <div class="who"><img class="face" src="./assets/avatar.webp" alt="" width="104" height="104"><div><h1>${esc(C.text.name[0])}</h1><span>${esc(S.qualification)}</span></div></div>
-  <p class="ask">${each(ask, ([l, x]) => `<span lang="${l}">${x}</span>`)}</p>
-  ${each(LANGS, (l, k) => `<a class="tongue" lang="${l}" data-lang="${l}" href="./${l}/"><strong>${LANG_NAMES[k][0]}</strong><span>${LANG_NAMES[k][1]}</span></a>`)}
-  <div class="notice">${each(notice, ([l, x]) => `<p lang="${l}">${x}</p>`)}</div>
-</main>
-<script src="./assets/site.js?v=${v}" defer></script>
-</body>
-</html>
+// Readers who already chose Hindi or English go straight there. site.js shows the pop-up to new readers.
+function popup() {
+  return `<script>try{var l=localStorage.getItem('lang');if(/^(hi|en)$/.test(l)&&!/choose/.test(location.search))location.replace('./'+l+'/')}catch(e){}</script>
+<div class="popup" role="dialog" aria-labelledby="popup-title" hidden>
+  <p id="popup-title"><span lang="mr">भाषा निवडा</span> <span lang="hi">भाषा चुनें</span> <span lang="en">Choose your language</span></p>
+  <div>${each(LANGS, (l, k) => `<a lang="${l}" data-lang="${l}" href="./${l}/">${LANG_NAMES[k]}</a>`)}</div>
+  <button type="button" class="close" aria-label="बंद करा / Close"><svg aria-hidden="true" class="i line" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
 `;
 }
 
-rmSync(OUT, { recursive: true, force: true });
 cpSync(join(SRC, 'assets'), join(OUT, 'assets'), { recursive: true });
 for (const f of ['style.css', 'site.js']) writeFileSync(join(OUT, 'assets', f), read(f));
 const put = (path, html) => { mkdirSync(join(OUT, path), { recursive: true }); writeFileSync(join(OUT, path, 'index.html'), html); };
-put('', chooser());
+put('', page(0, undefined, true));
 LANGS.forEach((l, i) => { put(l, page(i)); C.services.forEach((s) => put(`${l}/${s.id}`, page(i, s))); });
 writeFileSync(join(OUT, '.nojekyll'), '');
 writeFileSync(join(OUT, 'robots.txt'), S.preview ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n`);
