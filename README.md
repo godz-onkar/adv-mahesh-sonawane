@@ -2,7 +2,7 @@
 
 Draft for review: https://godz-onkar.github.io/adv-mahesh-sonawane/
 
-A small static website in Marathi, Hindi and English. There is a homepage and six service pages in each language. The main address opens the Marathi homepage with a language pop-up for new visitors; add `?choose` to see it again.
+A small static website in Marathi, Hindi and English. There is a homepage and six service pages in each language. The main address opens the Marathi homepage. New visitors to any homepage see a language pop-up; service pages never show it. Add `?choose` to a homepage address to see it again.
 
 ## Changing it
 

@@ -5,15 +5,21 @@
   const remember = (lang) => { try { localStorage.setItem('lang', lang); } catch (e) {} };
   $$('[data-lang]').forEach((a) => a.addEventListener('click', () => remember(a.dataset.lang)));
 
-  // Language pop-up on the main address, for people who have not chosen yet.
-  // Choosing Marathi, closing it, pressing Escape or tapping outside all leave them on this Marathi page.
+  // Language pop-up on the homepages, for people who have not chosen yet.
+  // Only a real choice is remembered for next time. Closing the pop-up hides it for this visit.
+  const here = document.documentElement.lang;
+  const visit = {
+    get asked() { try { return sessionStorage.getItem('asked'); } catch (e) { return null; } },
+    done() { try { sessionStorage.setItem('asked', '1'); } catch (e) {} }
+  };
   const popup = document.querySelector('.popup');
-  if (popup && popup.showModal) {
+  if (!popup) visit.done(); // They came in on a service page and are already reading in a language.
+  else if (popup.showModal) {
     let chosen = null;
     try { chosen = localStorage.getItem('lang'); } catch (e) {}
-    if (!chosen || /choose/.test(location.search)) popup.showModal();
-    popup.addEventListener('close', () => remember('mr'));
-    popup.querySelector('[data-lang=mr]').addEventListener('click', (e) => { e.preventDefault(); popup.close(); });
+    if ((!chosen && !visit.asked) || /choose/.test(location.search)) popup.showModal();
+    popup.addEventListener('close', visit.done);
+    popup.querySelector(`[data-lang=${here}]`).addEventListener('click', (e) => { e.preventDefault(); popup.close(); });
     popup.querySelector('.close').addEventListener('click', () => popup.close());
     popup.addEventListener('click', (e) => {
       const box = popup.getBoundingClientRect();

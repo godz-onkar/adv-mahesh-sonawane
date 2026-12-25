@@ -228,7 +228,7 @@ ${S.showReviews && svc.quote ? `
 
   return `${head({ lang, title, desc, root, path: svc ? svc.id + '/' : '' })}
 <body data-page="${svc ? svc.id : 'home'}">
-${front ? popup() : ''}${hero}
+${svc ? '' : popup(root, front)}${hero}
 <main>
 ${svc ? serviceMain() : homeMain()}
 
@@ -262,14 +262,15 @@ ${svc ? `
 `.replace(/<a (?![^>]*target=)([^>]*href="https:[^>]*)>/g, '<a $1 target="_blank" rel="noopener">').replace(/\n{3,}/g, '\n\n');
 }
 
-// Readers who already chose Hindi or English go straight there. site.js shows the pop-up to new readers.
-function popup() {
-  return `<script>try{var l=localStorage.getItem('lang');if(/^(hi|en)$/.test(l)&&!/choose/.test(location.search))location.replace('./'+l+'/')}catch(e){}</script>
-<dialog class="popup" aria-labelledby="popup-title">
+// On every homepage. site.js opens it for readers who have not chosen a language yet.
+// On the main address, readers who already chose Hindi or English go straight there.
+function popup(root, front) {
+  return `${front ? `<script>try{var l=localStorage.getItem('lang');if(/^(hi|en)$/.test(l)&&!/choose/.test(location.search))location.replace('./'+l+'/')}catch(e){}</script>
+` : ''}<dialog class="popup" aria-labelledby="popup-title">
   <button type="button" class="close" aria-label="बंद करा / Close"><svg aria-hidden="true" class="i line" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <div class="popup-who"><img src="./assets/avatar.webp" alt="" width="72" height="72"><p><strong>${esc(C.text.shortName[0])}</strong> <span lang="en">${esc(C.text.shortName[2])}</span></p></div>
+  <div class="popup-who"><img src="${root}assets/avatar.webp" alt="" width="72" height="72"><p><strong>${esc(C.text.shortName[0])}</strong> <span lang="en">${esc(C.text.shortName[2])}</span></p></div>
   <h2 id="popup-title" tabindex="-1" autofocus>${each(C.askLanguage, (q, k) => `<span lang="${LANGS[k]}">${esc(q)}</span> `)}</h2>
-  ${each(LANGS, (l, k) => `<a lang="${l}" data-lang="${l}" href="./${l}/"><strong>${LANG_NAMES[k]}</strong><span>${esc(C.readIn[k])}</span></a>`)}
+  ${each(LANGS, (l, k) => `<a lang="${l}" data-lang="${l}" href="${root}${l}/"><strong>${LANG_NAMES[k]}</strong><span>${esc(C.readIn[k])}</span></a>`)}
 </dialog>
 `;
 }
