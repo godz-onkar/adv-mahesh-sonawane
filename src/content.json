@@ -1,0 +1,868 @@
+{
+ "text": {
+  "priv": ["तुम्ही येथे लिहिलेले नाव ही वेबसाइट साठवत नाही. तुम्ही फोन, मेसेज किंवा ईमेल केल्यास तुमची माहिती फक्त तुम्हाला उत्तर देण्यासाठी वापरली जाते.", "आप यहाँ जो नाम लिखते हैं, यह वेबसाइट उसे सेव नहीं करती। आप फ़ोन, मैसेज या ईमेल करें तो आपकी जानकारी सिर्फ़ आपको जवाब देने के लिए इस्तेमाल होती है।", "This website does not store the name you type. If you call, message or email, your details are used only to reply to you."],
+  "privH": ["गोपनीयता:", "गोपनीयता:", "Privacy:"],
+  "navCost": ["वेळ आणि खर्च", "समय और ख़र्च", "Time and cost"],
+  "navStep": ["टप्पे", "चरण", "Steps"],
+  "navDo": ["काय करतात", "क्या करते हैं", "What he does"],
+  "ctaHome": ["हातात कागद आहे? त्याचा अर्थ विचारा.", "हाथ में काग़ज़ है? उसका मतलब पूछें।", "Got a paper in your hand? Ask what it means."],
+  "formNote": ["मेसेज तुमच्या WhatsApp मध्ये उघडेल. पाठवण्यापूर्वी तुम्ही तो बदलू शकता. ही वेबसाइट काहीही साठवत नाही.", "मैसेज आपके WhatsApp में खुलेगा। भेजने से पहले आप उसे बदल सकते हैं। यह वेबसाइट कुछ भी सेव नहीं करती।", "The message opens in your WhatsApp, where you can change it before sending. This website stores nothing."],
+  "formGo": ["WhatsApp वर पाठवा", "WhatsApp पर भेजें", "Send on WhatsApp"],
+  "formName": ["तुमचे नाव", "आपका नाम", "Your name"],
+  "formP": ["कशाबद्दल आहे ते निवडा.", "किस बारे में है, चुनें।", "Choose what it is about."],
+  "formH": ["तुमचे काम सांगा", "अपना काम बताएँ", "Describe your matter"],
+  "role": ["वकील, पुणे आणि पिंपरी-चिंचवड", "वकील, पुणे और पिंपरी-चिंचवड़", "Advocate, Pune and Pimpri-Chinchwad"],
+  "heroH": ["सही करण्याआधी, पैसे देण्याआधी, उत्तर देण्याआधी वकिलाला विचारा.", "हस्ताक्षर, भुगतान या जवाब से पहले वकील से पूछें।", "Ask an advocate before you sign, pay or reply."],
+  "elseH": ["तुमची परिस्थिती वेगळी आहे का?", "क्या आपकी स्थिति अलग है?", "Is your situation different?"],
+  "general": ["ही सर्वसाधारण माहिती आहे. तुमच्या प्रकरणातील तथ्यांनुसार उत्तर वेगळे असू शकते.", "यह सामान्य जानकारी है। आपके मामले के तथ्यों के अनुसार जवाब अलग हो सकता है।", "This is general information. The answer can change with the facts of your case."],
+  "askH": ["लोक नेहमी विचारतात", "लोग अक्सर पूछते हैं", "What people usually ask"],
+  "timeH": ["वेळ आणि खर्च", "समय और ख़र्च", "Time and cost"],
+  "bringP": ["सर्व कागदपत्रे नसली तरी चालेल. जे आहे ते आणा, बाकीचे काय लागेल ते सांगितले जाईल.", "सभी काग़ज़ात न हों तो भी चलेगा। जो है वह लाएँ, बाक़ी क्या चाहिए बता दिया जाएगा।", "You do not need everything to begin. Bring what you have, and you will be told what else is needed."],
+  "stepH": ["पहिल्या फोनपासून पुढे काय होते", "पहले फ़ोन के बाद क्या होता है", "What happens after you call"],
+  "when": ["कधी लागते:", "कब चाहिए:", "When you need it:"],
+  "doH": ["यासाठी ते काय करतात", "इसके लिए वे क्या करते हैं", "What he does for you"],
+  "riskH": ["यातून काय टाळता येते", "इससे क्या टाला जा सकता है", "What this helps you avoid"],
+  "more2": ["टप्पे, वेळ आणि प्रश्न पहा", "चरण, समय और सवाल देखें", "See the steps, timing and answers"],
+  "mail": ["ईमेल करा", "ईमेल करें", "Send an email"],
+  "sms": ["मेसेज पाठवा", "मैसेज भेजें", "Send a message"],
+  "aboutP": ["अ‍ॅड. महेश संजय सोनवणे पुणे आणि पिंपरी-चिंचवडमधील व्यक्ती, कुटुंबे आणि व्यवसायांची दस्तऐवजांची आणि न्यायालयीन कामे पाहतात.", "एड. महेश संजय सोनवणे पुणे और पिंपरी-चिंचवड़ के लोगों, परिवारों और व्यवसायों के दस्तावेज़ी और अदालती काम देखते हैं।", "Adv. Mahesh Sanjay Sonawane handles documents and court matters for people, families and businesses in Pune and Pimpri-Chinchwad."],
+  "expH": ["त्यांच्यासोबत काम कसे चालते", "उनके साथ काम कैसे चलता है", "What working with him is like"],
+  "gotP": ["त्यांच्याच शब्दांत, Google वरून. प्रत्येक प्रकरण वेगळे असते, त्यामुळे निकालही वेगळा असू शकतो.", "उन्हीं के शब्दों में, Google से। हर मामला अलग होता है, इसलिए नतीजा भी अलग हो सकता है।", "In their own words, from Google. Every matter is different, so results can differ too."],
+  "gotH": ["पक्षकारांना काय मिळाले", "मुवक्किलों को क्या मिला", "What clients came away with"],
+  "idxH": ["एकाच वकिलाकडे ही सर्व कामे", "एक ही वकील के पास ये सभी काम", "One advocate for all of this"],
+  "navQ": ["प्रश्न", "सवाल", "Questions"],
+  "heroRev": ["Google वर 4.9, 20 अभिप्राय", "Google पर 4.9, 20 समीक्षाएँ", "4.9 on Google from 20 reviews"],
+  "name": ["अ‍ॅड. महेश संजय सोनवणे", "एड. महेश संजय सोनवणे", "Adv. Mahesh Sanjay Sonawane"],
+  "menu": ["मुख्य मेनू", "मुख्य मेनू", "Main menu"],
+  "navWork": ["सेवा", "सेवाएँ", "Services"],
+  "navReviews": ["अभिप्राय", "समीक्षाएँ", "Reviews"],
+  "navAbout": ["वकिलांविषयी", "वकील के बारे में", "About"],
+  "navOffice": ["कार्यालय", "कार्यालय", "Office"],
+  "lede": ["पुणे आणि पिंपरी-चिंचवडमध्ये मालमत्तेची कागदपत्रे, करार, नोटीस, न्यायालयीन कामे आणि जामीन यांसाठी मदत.", "पुणे और पिंपरी-चिंचवड़ में संपत्ति के काग़ज़ात, अनुबंध, नोटिस, अदालती काम और ज़मानत के लिए मदद।", "Help with property papers, agreements, notices, court matters and bail in Pune and Pimpri-Chinchwad."],
+  "call": ["88051 71345 वर कॉल करा", "88051 71345 पर कॉल करें", "Call 88051 71345"],
+  "wa": ["WhatsApp करा", "WhatsApp करें", "Message on WhatsApp"],
+  "waMsg": ["नमस्कार, मला एका कायदेशीर कामाबद्दल बोलायचे आहे.", "नमस्ते, मुझे एक क़ानूनी काम के बारे में बात करनी है।", "Hello, I would like to speak about a legal matter."],
+  "waHi": ["नमस्कार,", "नमस्ते,", "Hello,"],
+  "hours": ["सोमवार ते शनिवार, सकाळी 8 ते रात्री 10", "सोमवार से शनिवार, सुबह 8 से रात 10 बजे", "Monday to Saturday, 8 am to 10 pm"],
+  "swAlt": ["शनिवारवाडा, पुणे", "शनिवारवाड़ा, पुणे", "The carved balcony of Shaniwar Wada, Pune"],
+  "workH": ["तुमच्यासमोर काय प्रश्न आहे?", "आपके सामने क्या सवाल है?", "What are you dealing with?"],
+  "workP": ["तुमच्या परिस्थितीशी जुळणारी ओळ निवडा. त्यातून तुम्हाला काय मिळेल आणि सोबत काय आणायचे ते पहा.", "अपनी स्थिति से मिलती पंक्ति चुनें। उससे आपको क्या मिलेगा और साथ क्या लाना है, देखें।", "Pick the line that fits. See what it gets you and what to bring."],
+  "bring": ["सोबत काय आणावे", "साथ क्या लाएँ", "What to bring"],
+  "waAsk": ["याबद्दल WhatsApp वर विचारा", "इसके बारे में WhatsApp पर पूछें", "Ask about this on WhatsApp"],
+  "other": ["यादीत नाव नसले तरी विचारा. सर्व कायदेविषयक कामे केली जातात.", "सूची में नाम न हो तो भी पूछें। सभी क़ानूनी काम किए जाते हैं।", "Not on the list? Ask anyway. All kinds of legal work are taken up."],
+  "revH": ["Google वरील अभिप्राय", "Google पर समीक्षाएँ", "Reviews on Google"],
+  "revCount": ["20 अभिप्राय", "20 समीक्षाएँ", "20 reviews"],
+  "revAll": ["सर्व 20 अभिप्राय Google वर वाचा", "सभी 20 समीक्षाएँ Google पर पढ़ें", "Read all 20 reviews on Google"],
+  "revNote": ["अभिप्राय मूळ भाषेत, जसेच्या तसे. 25 डिसेंबर 2026 रोजी Google वरून घेतले.", "समीक्षाएँ मूल भाषा में, ज्यों की त्यों। 25 दिसंबर 2026 को Google से ली गईं।", "Shown word for word, as they appeared on Google on 25 December 2026."],
+  "ago": ["महिन्यांपूर्वी", "महीने पहले", "months ago"],
+  "more": ["आणखी", "ज़्यादा", "More"],
+  "less": ["कमी दाखवा", "कम दिखाएँ", "Less"],
+  "aboutH": ["तुमचे काम कोणाच्या हाती असेल", "आपका काम किसके हाथ में होगा", "Who will handle your matter"],
+  "qH": ["फोन करण्यापूर्वी पडणारे प्रश्न", "फ़ोन करने से पहले के सवाल", "Questions people ask before calling"],
+  "offH": ["पुढचे पाऊल टाकण्यापूर्वी बोला.", "अगला क़दम उठाने से पहले बात करें।", "Talk it through before your next step."],
+  "offP": ["कागदपत्रे हातात असोत किंवा नसोत, काय घडले ते सांगा. कार्यालयात येण्यापूर्वी फोन करून वेळ ठरवा.", "काग़ज़ात हाथ में हों या न हों, क्या हुआ है वह बताएँ। कार्यालय आने से पहले फ़ोन करके समय तय कर लें।", "With or without papers in hand, explain what has happened. Please call to fix a time before you visit the office."],
+  "addr": ["राम हिरा रेसिडेन्सी, जुना दिघी रोड, साई विठ्ठल नगर, पिंपरी-चिंचवड, महाराष्ट्र 411039", "राम हिरा रेसिडेंसी, पुराना दिघी रोड, साई विट्ठल नगर, पिंपरी-चिंचवड़, महाराष्ट्र 411039", "Ram Hira Residency, Old Dighi Road, Sai Vittal Nagar, Pimpri-Chinchwad, Maharashtra 411039"],
+  "dir": ["नकाशावर रस्ता पहा", "नक़्शे पर रास्ता देखें", "Get directions"],
+  "barCall": ["कॉल करा", "कॉल करें", "Call"],
+  "barDir": ["रस्ता", "रास्ता", "Directions"],
+  "legal": ["ही वेबसाइट फक्त माहितीसाठी आहे. ही जाहिरात किंवा काम मिळवण्याचे आवाहन नाही आणि येथील मजकूर कायदेशीर सल्ला नाही. वेबसाइट पाहिल्याने किंवा संपर्क केल्याने वकील व पक्षकार असे नाते तयार होत नाही.", "यह वेबसाइट केवल जानकारी के लिए है। यह विज्ञापन या काम माँगने का प्रयास नहीं है और यहाँ लिखी बातें क़ानूनी सलाह नहीं हैं। वेबसाइट देखने या संपर्क करने से वकील और मुवक्किल का संबंध नहीं बनता।", "This website is for information only. It is not an advertisement or a request for work, and nothing here is legal advice. Viewing the site or making contact does not create an advocate and client relationship."],
+  "photos": ["शनिवारवाड्याचे छायाचित्र:", "शनिवारवाड़ा की तस्वीर:", "Shaniwar Wada photograph:"],
+  "photoEdit": ["आकारात बदल केला आहे.", "आकार में बदलाव किया गया है।", "Cropped."]
+ },
+ "topics": [
+  ["मालमत्ता", "संपत्ति", "Property"],
+  ["भाडे", "किराया", "Renting"],
+  ["कौटुंबिक वाटणी", "पारिवारिक बँटवारा", "Family property"],
+  ["करार", "अनुबंध", "Agreement"],
+  ["नोटीस किंवा वाद", "नोटिस या विवाद", "Notice or dispute"],
+  ["अटक किंवा जामीन", "गिरफ़्तारी या ज़मानत", "Arrest or bail"]
+ ],
+ "services": [
+  {
+   "id": "property",
+   "situation": ["मला फ्लॅट, घर किंवा जमीन घ्यायची किंवा विकायची आहे.", "मुझे फ़्लैट, घर या ज़मीन ख़रीदनी या बेचनी है।", "I am buying or selling a flat, house or land."],
+   "outcome": ["पैसे देण्यापूर्वी मालमत्तेची खरी स्थिती जाणून घ्या.", "पैसे देने से पहले संपत्ति की सही स्थिति जानें।", "Know what you are buying before you pay."],
+   "lede": ["पुणे आणि पिंपरी-चिंचवडमध्ये फ्लॅट, घर किंवा जमीन घेणाऱ्या आणि विकणाऱ्यांसाठी मालकीची तपासणी, खरेदीखत, गहाणखत आणि नोंदणी.", "पुणे और पिंपरी-चिंचवड़ में फ़्लैट, घर या ज़मीन ख़रीदने और बेचने वालों के लिए मालिकाना हक़ की जाँच, बिक्रीनामा, बंधक पत्र और पंजीकरण।", "Title checks, sale deeds, mortgage papers and registration for people buying or selling in Pune and Pimpri-Chinchwad."],
+   "items": [
+    {
+     "name": ["मालमत्ता पडताळणी", "संपत्ति की जाँच", "Title Search"],
+     "gets": ["मालकी, कर्ज आणि दावे याबाबत नोंदी काय सांगतात, हे पैसे देण्यापूर्वी कळते.", "मालिकाना हक़, क़र्ज़ और दावों के बारे में रिकॉर्ड क्या कहते हैं, यह पैसे देने से पहले पता चलता है।", "You see what the records say about ownership, loans and claims before you pay."],
+     "when": ["टोकन रक्कम देण्यापूर्वी", "टोकन रक़म देने से पहले", "Before you pay a token amount"]
+    },
+    {
+     "name": ["खरेदीखत", "बिक्रीनामा", "Sale Deed"],
+     "gets": ["ठरलेल्या अटींवर मालकी हस्तांतरित होते, सर्व काही लेखी.", "तय शर्तों पर मालिकाना हक़ बदलता है, सब कुछ लिखित में।", "Ownership passes on the terms you agreed, with everything in writing."],
+     "when": ["किंमत ठरल्यावर, मालकी बदलताना", "क़ीमत तय होने पर, मालिकाना हक़ बदलते समय", "When the price is settled and ownership is to pass"]
+    },
+    {
+     "name": ["गहाणखत", "बंधक पत्र", "Mortgage Deed"],
+     "gets": ["काय तारण ठेवत आहात आणि ते कधी मोकळे होईल, हे स्पष्ट राहते.", "क्या गिरवी रख रहे हैं और वह कब छूटेगा, यह साफ़ रहता है।", "You know what you are pledging and when it is released."],
+     "when": ["मालमत्तेवर कर्ज घेताना", "संपत्ति पर क़र्ज़ लेते समय", "When a loan is taken against property"]
+    },
+    {
+     "name": ["दस्त नोंदणी", "दस्तावेज़ पंजीकरण", "Document Registration"],
+     "gets": ["तुमचा दस्त सरकारी नोंदीत येतो.", "आपका दस्तावेज़ सरकारी रिकॉर्ड में दर्ज होता है।", "Your document goes on the government record."],
+     "when": ["दस्त सही करण्यासाठी तयार झाल्यावर", "दस्तावेज़ हस्ताक्षर के लिए तैयार होने पर", "Once the deed is ready to sign"]
+    }
+   ],
+   "docs": [
+    [
+     "7/12 उतारा किंवा मालमत्ता पत्रक",
+     "इंडेक्स II",
+     "आधीची खरेदीखते",
+     "चालू घरपट्टी पावती",
+     "आधार आणि पॅन कार्ड"
+    ],
+    [
+     "7/12 उतारा या प्रॉपर्टी कार्ड",
+     "इंडेक्स II",
+     "पुराने बिक्रीनामे",
+     "हाल की प्रॉपर्टी टैक्स रसीद",
+     "आधार और पैन कार्ड"
+    ],
+    [
+     "7/12 extract or property card",
+     "Index II",
+     "Earlier sale deeds",
+     "Latest property tax receipt",
+     "Aadhaar and PAN cards"
+    ]
+   ],
+   "risks": [
+    [
+     ["न सांगितलेले कर्ज", "छुपाया गया क़र्ज़", "A loan nobody mentioned"],
+     ["कर्जाचा बोजा विकणाऱ्यासोबत जात नाही. तो मालमत्तेवर राहू शकतो.", "क़र्ज़ का बोझ बेचने वाले के साथ नहीं जाता। वह संपत्ति पर रह सकता है।", "The bank’s claim does not leave with the seller. It can stay on the property you bought."]
+    ],
+    [
+     ["एकटाच मालक नसलेला विक्रेता", "बेचने वाला अकेला मालिक नहीं", "A seller who is not the only owner"],
+     ["सही न केलेला भाऊ, बहीण किंवा वारस नंतर व्यवहाराला आव्हान देऊ शकतो.", "जिस भाई, बहन या वारिस ने हस्ताक्षर नहीं किए, वह बाद में सौदे को चुनौती दे सकता है।", "A brother, sister or heir who did not sign can challenge the sale later."]
+    ],
+    [
+     ["नोंदणी न झालेले खरेदीखत", "बिना पंजीकरण का बिक्रीनामा", "A sale deed that was never registered"],
+     ["नोंदणी न केलेल्या खरेदीखताने घर, फ्लॅट किंवा जमीन तुमच्या नावावर होत नाही.", "बिना पंजीकरण के बिक्रीनामे से घर, फ़्लैट या ज़मीन आपके नाम नहीं होती।", "An unregistered sale deed does not make you the owner of a flat, house or land."]
+    ]
+   ],
+   "steps": [
+    [
+     ["कागदपत्रे दाखवा", "काग़ज़ात दिखाएँ", "Share the papers"],
+     ["7/12 किंवा मालमत्ता पत्रक, इंडेक्स II आणि जुनी खरेदीखते.", "7/12 या प्रॉपर्टी कार्ड, इंडेक्स II और पुराने बिक्रीनामे।", "The 7/12 or property card, Index II and earlier deeds."]
+    ],
+    [
+     ["नोंदी तपासल्या जातात", "रिकॉर्ड की जाँच होती है", "The records are searched"],
+     ["मालकीचा इतिहास मागे जाऊन पाहिला जातो, साधारणपणे सुमारे 30 वर्षांचा.", "मालिकाना हक़ का पुराना इतिहास देखा जाता है, आम तौर पर क़रीब 30 साल का।", "Ownership is traced back, commonly over about 30 years."]
+    ],
+    [
+     ["काय आढळले ते कळते", "क्या मिला, यह पता चलता है", "You get the findings"],
+     ["काय स्पष्ट आहे, काय अपुरे आहे आणि पैसे देण्यापूर्वी काय मागायचे.", "क्या साफ़ है, क्या अधूरा है और पैसे देने से पहले क्या माँगना है।", "What is clear, what is missing and what to ask for before you pay."]
+    ],
+    [
+     ["दस्त आणि नोंदणी", "दस्तावेज़ और पंजीकरण", "Deed and registration"],
+     ["खरेदीखत तयार होते, सह्या होतात आणि नोंदणी होते.", "बिक्रीनामा बनता है, हस्ताक्षर होते हैं और पंजीकरण होता है।", "The deed is drafted, signed and registered."]
+    ]
+   ],
+   "time": ["वेळ नोंदी किती जुन्या आहेत आणि कार्यालयातून प्रती किती लवकर मिळतात यावर अवलंबून असतो. मुद्रांक शुल्क आणि नोंदणी शुल्क सरकारला जाते. ते वकिलांच्या फीपेक्षा वेगळे असते. सुरू करण्यापूर्वी दोन्ही रकमा विचारून घ्या.", "समय इस पर निर्भर है कि रिकॉर्ड कितने पुराने हैं और कार्यालय से नक़लें कितनी जल्दी मिलती हैं। स्टाम्प ड्यूटी और पंजीकरण शुल्क सरकार को जाता है। यह वकील की फ़ीस से अलग है। शुरू करने से पहले दोनों रक़में पूछ लें।", "Time depends on how old the records are and how soon the offices give copies. Stamp duty and registration charges go to the government and are separate from his fee. Ask for both figures before you begin."],
+   "quote": [
+    "His detailed title search report gave me complete confidence before proceeding with the transaction.",
+    "Pawan Tak"
+   ],
+   "questions": [
+    [
+     ["इंडेक्स II म्हणजे मालकीचा पुरावा का?", "क्या इंडेक्स II मालिकाना हक़ का सबूत है?", "Is Index II proof of ownership?"],
+     ["एकट्याने नाही. दस्त नोंदवला गेला एवढेच त्यातून कळते. मालकी तपासण्यासाठी सर्व जुने दस्त वाचावे लागतात.", "अकेले नहीं। इससे सिर्फ़ यह पता चलता है कि दस्तावेज़ दर्ज हुआ। मालिकाना हक़ जाँचने के लिए सभी पुराने दस्तावेज़ पढ़ने होते हैं।", "Not by itself. It shows that a document was registered. The earlier deeds have to be read to check the ownership."]
+    ],
+    [
+     ["मालकीची तपासणी कधी करावी?", "मालिकाना हक़ की जाँच कब करवाएँ?", "When should I get the title checked?"],
+     ["टोकन देण्यापूर्वी, किंवा किमान करारावर सही करण्यापूर्वी. दिलेले पैसे परत मिळवणे अवघड असते.", "टोकन देने से पहले, या कम से कम अनुबंध पर हस्ताक्षर से पहले। दिए हुए पैसे वापस पाना मुश्किल होता है।", "Before paying a token amount, or at least before signing the agreement. Money is hard to recover once paid."]
+    ],
+    [
+     ["खरेदीखताची नोंदणी किती दिवसांत करावी?", "बिक्रीनामे का पंजीकरण कितने दिन में करें?", "How soon must a sale deed be registered?"],
+     ["सही केल्यापासून चार महिन्यांच्या आत दस्त नोंदणीसाठी सादर करावा. उशीर झाल्यास दंड लागू शकतो.", "हस्ताक्षर के चार महीने के अंदर दस्तावेज़ पंजीकरण के लिए पेश करें। देर होने पर जुर्माना लग सकता है।", "Present it within four months of signing. A late deed can attract a penalty."]
+    ],
+    [
+     ["विक्रेत्याकडे फक्त मुखत्यारपत्र आहे. चालेल का?", "बेचने वाले के पास सिर्फ़ मुख़्तारनामा है। क्या यह ठीक है?", "The seller only has a power of attorney. Is that safe?"],
+     ["मुखत्यारपत्राने कोणी मालक होत नाही. ते कोणी दिले, अजून वैध आहे का आणि विक्रीचा अधिकार देते का, हे आधी तपासा.", "मुख़्तारनामे से कोई मालिक नहीं बनता। वह किसने दिया, अब भी मान्य है या नहीं और बेचने का अधिकार देता है या नहीं, पहले जाँचें।", "A power of attorney does not make anyone the owner. First check who gave it, whether it is still valid and whether it allows a sale."]
+    ]
+   ],
+   "cta": ["मालमत्ता पसंत पडली? आधी तिची कागदपत्रे तपासून घ्या.", "संपत्ति पसंद आई? पहले उसके काग़ज़ात जँचवा लें।", "Found a property? Get its papers checked first."]
+  },
+  {
+   "id": "renting",
+   "situation": ["मला घर किंवा दुकान भाड्याने द्यायचे किंवा घ्यायचे आहे.", "मुझे घर या दुकान किराए पर देनी या लेनी है।", "I am renting out, or renting, a home or shop."],
+   "outcome": ["चावी देण्यापूर्वी भाडे, अनामत आणि जागा सोडण्याच्या अटी ठरवून घ्या.", "चाबी देने से पहले किराया, जमा रक़म और जगह छोड़ने की शर्तें तय कर लें।", "Settle rent, deposit and exit terms before the keys change hands."],
+   "lede": ["मालक आणि भाडेकरू दोघांसाठी लीव्ह अँड लायसन्स आणि भाडेकरार, स्पष्ट भाषेत आणि योग्य नोंदणीसह.", "मालिक और किराएदार दोनों के लिए लीव एंड लाइसेंस और किरायानामा, साफ़ भाषा में और सही पंजीकरण के साथ।", "Leave and licence and rent agreements for owners and tenants, in clear words and properly registered."],
+   "items": [
+    {
+     "name": ["लीव्ह अँड लायसन्स", "लीव एंड लाइसेंस", "Leave and Licence Agreement"],
+     "gets": ["ठराविक कालावधी, भाडे आणि अनामत, महाराष्ट्राच्या कायद्यानुसार नोंदणीसह.", "तय अवधि, किराया और जमा रक़म, महाराष्ट्र के क़ानून के अनुसार पंजीकरण के साथ।", "A fixed period, rent and deposit, registered as Maharashtra law requires."],
+     "when": ["घर, दुकान किंवा ऑफिस ठराविक काळासाठी देताना", "घर, दुकान या ऑफ़िस तय समय के लिए देते समय", "When a home, shop or office is let for a fixed period"]
+    },
+    {
+     "name": ["भाडेकरार", "किरायानामा", "Rent Agreement"],
+     "gets": ["कोणता खर्च कोणाचा, हे मालक आणि भाडेकरू दोघांनाही माहीत असते.", "कौन सा ख़र्च किसका है, यह मालिक और किराएदार दोनों को पता रहता है।", "Owner and tenant both know who pays for what."],
+     "when": ["भाडेकरू ठेवताना किंवा करार वाढवताना", "किराएदार रखते समय या अनुबंध बढ़ाते समय", "When a tenancy starts or is renewed"]
+    }
+   ],
+   "docs": [
+    [
+     "मालकीचा पुरावा आणि वीज बिल",
+     "दोन्ही पक्षांचे आधार आणि पॅन कार्ड",
+     "पासपोर्ट आकाराचे फोटो",
+     "ठरलेले भाडे, अनामत रक्कम आणि कालावधी"
+    ],
+    [
+     "मालिकाना हक़ का सबूत और बिजली बिल",
+     "दोनों पक्षों के आधार और पैन कार्ड",
+     "पासपोर्ट साइज़ फ़ोटो",
+     "तय किराया, जमा रक़म और अवधि"
+    ],
+    [
+     "Proof of ownership and electricity bill",
+     "Aadhaar and PAN cards of both sides",
+     "Passport-size photos",
+     "The agreed rent, deposit and period"
+    ]
+   ],
+   "risks": [
+    [
+     ["परत न मिळणारी अनामत", "वापस न मिलने वाली जमा रक़म", "A deposit that does not come back"],
+     ["रक्कम, कोणती कपात चालेल आणि परत देण्याची तारीख लिहून ठेवा.", "रक़म, कौन सी कटौती मान्य है और लौटाने की तारीख़ लिख लें।", "Write down the amount, which deductions are allowed and the date of return."]
+    ],
+    [
+     ["जागा न सोडणारा भाडेकरू", "जगह न छोड़ने वाला किराएदार", "A tenant who will not leave"],
+     ["नोंदणीकृत करार आणि स्पष्ट शेवटची तारीख असेल, तर तुमची बाजू सिद्ध करणे सोपे जाते.", "पंजीकृत अनुबंध और साफ़ आख़िरी तारीख़ हो, तो आपका पक्ष साबित करना आसान होता है।", "A registered agreement with a clear end date makes your position easier to prove."]
+    ],
+    [
+     ["दुरुस्ती आणि बिलांवरून भांडण", "मरम्मत और बिलों पर झगड़ा", "Fights over repairs and bills"],
+     ["सोसायटी, वीज, रंगकाम आणि दुरुस्तीचा खर्च कोणाचा, हे आधीच ठरवा.", "सोसायटी, बिजली, रंगाई और मरम्मत का ख़र्च किसका है, पहले तय करें।", "Settle early who pays for society charges, electricity, painting and repairs."]
+    ]
+   ],
+   "steps": [
+    [
+     ["अटी सांगा", "शर्तें बताएँ", "Tell the terms"],
+     ["भाडे, अनामत, कालावधी, नोटीस मुदत आणि घरातील वस्तू.", "किराया, जमा रक़म, अवधि, नोटिस का समय और घर का सामान।", "Rent, deposit, period, notice time and what the home includes."]
+    ],
+    [
+     ["मसुदा वाचा", "मसौदा पढ़ें", "Read the draft"],
+     ["सही करण्यापूर्वी दोन्ही पक्ष अटी साध्या भाषेत पाहतात.", "हस्ताक्षर से पहले दोनों पक्ष शर्तें आसान भाषा में देखते हैं।", "Both sides see the terms in plain language before signing."]
+    ],
+    [
+     ["ओळखपत्रे आणि साक्षीदार", "पहचान पत्र और गवाह", "Identity and witnesses"],
+     ["नोंदणीसाठी आधार, पॅन आणि साक्षीदारांची तयारी होते.", "पंजीकरण के लिए आधार, पैन और गवाहों की तैयारी होती है।", "Aadhaar, PAN and witnesses are arranged for registration."]
+    ],
+    [
+     ["नोंदणी", "पंजीकरण", "Registration"],
+     ["करार नोंदवला जातो आणि प्रत दोघांकडे राहते.", "अनुबंध दर्ज होता है और कॉपी दोनों के पास रहती है।", "The agreement is registered and each side keeps a copy."]
+    ]
+   ],
+   "time": ["दोन्ही पक्ष कागदपत्रे आणि अटी किती लवकर देतात यावर वेळ अवलंबून असतो. मुद्रांक शुल्क भाडे, अनामत आणि कालावधीवर ठरते आणि ते वकिलांच्या फीपेक्षा वेगळे असते.", "समय इस पर निर्भर है कि दोनों पक्ष काग़ज़ात और शर्तें कितनी जल्दी देते हैं। स्टाम्प ड्यूटी किराए, जमा रक़म और अवधि से तय होती है और वकील की फ़ीस से अलग है।", "It moves as fast as both sides share their papers and agree on terms. Stamp duty depends on the rent, deposit and period, and is separate from his fee."],
+   "quote": [
+    "Adv. Mahesh Sonawane completed my agreement process smoothly and delivered all the documents on time, ensuring that my work was not delayed or stopped.",
+    "Dr. Sachin Bhagwat Umbarkar"
+   ],
+   "questions": [
+    [
+     ["11 महिन्यांच्या कराराला नोंदणी लागत नाही का?", "क्या 11 महीने के अनुबंध को पंजीकरण नहीं चाहिए?", "Is an 11-month agreement exempt from registration?"],
+     ["महाराष्ट्रात लागते. लीव्ह अँड लायसन्स करार कितीही महिन्यांचा असला तरी लेखी आणि नोंदणीकृत असावा लागतो. नोंदणीची जबाबदारी मालकाची असते.", "महाराष्ट्र में चाहिए। लीव एंड लाइसेंस अनुबंध कितने भी महीने का हो, लिखित और पंजीकृत होना ज़रूरी है। पंजीकरण की ज़िम्मेदारी मालिक की है।", "Not in Maharashtra. A leave and licence agreement must be written and registered whatever its length, and the duty to register is on the owner."]
+    ],
+    [
+     ["लीव्ह अँड लायसन्स आणि भाडेकरार यात फरक काय?", "लीव एंड लाइसेंस और किरायानामे में क्या फ़र्क़ है?", "What separates leave and licence from a rent agreement?"],
+     ["लायसन्स म्हणजे ठराविक काळासाठी जागा वापरण्याची परवानगी. भाडेकरारातून भाडेकरूला अधिक हक्क मिळू शकतात. तुमच्यासाठी कोणता योग्य ते आधी विचारा.", "लाइसेंस यानी तय समय के लिए जगह इस्तेमाल करने की अनुमति। किरायानामे से किराएदार को ज़्यादा हक़ मिल सकते हैं। आपके लिए कौन सा सही है, पहले पूछें।", "A licence is permission to use a place for a fixed time. A tenancy can give the tenant stronger rights. Ask which one suits your case."]
+    ],
+    [
+     ["मालक मध्येच भाडे वाढवू शकतो का?", "क्या मालिक बीच में किराया बढ़ा सकता है?", "Can the owner raise the rent midway?"],
+     ["करारात तशी अट असेल तरच. वार्षिक वाढ हवी असेल तर ती सुरुवातीलाच लिहा.", "सिर्फ़ तब, जब अनुबंध में ऐसी शर्त हो। सालाना बढ़ोतरी चाहिए तो शुरू में ही लिखें।", "Only if the agreement allows it. If there will be a yearly increase, write it in at the start."]
+    ]
+   ],
+   "cta": ["अटी ठरल्या? त्या लिहून नोंदवून घ्या.", "शर्तें तय हुईं? उन्हें लिखवाकर दर्ज करवा लें।", "Terms agreed? Get them written and registered."]
+  },
+  {
+   "id": "family",
+   "situation": ["कुटुंबात वाटणी करायची आहे किंवा माझ्या वतीने कोणी काम करायचे आहे.", "परिवार में बँटवारा करना है या मेरी ओर से किसी को काम करना है।", "We are dividing family property, or someone must act for me."],
+   "outcome": ["सर्वांचे एकमत असतानाच प्रत्येकाचा हिस्सा लेखी करा.", "सबकी सहमति रहते हर एक का हिस्सा लिखित में कर लें।", "Put each person’s share on paper while everyone agrees."],
+   "lede": ["कुटुंबे आणि सहमालकांसाठी वाटणीपत्र, मुखत्यारपत्र आणि प्रतिज्ञापत्र. प्रत्येकाला समजेल अशा भाषेत.", "परिवारों और सह-मालिकों के लिए बँटवारानामा, मुख़्तारनामा और शपथ पत्र। ऐसी भाषा में जो सबको समझ आए।", "Partition deeds, powers of attorney and affidavits for families and co-owners, in words everyone can follow."],
+   "items": [
+    {
+     "name": ["वाटणीपत्र", "बँटवारानामा", "Partition Deed"],
+     "gets": ["प्रत्येकाचा हिस्सा लेखी होतो, त्यामुळे कोणाचे काय ते स्पष्ट राहते.", "हर हिस्सा लिखित में होता है, इसलिए किसका क्या है यह साफ़ रहता है।", "Each share is written down, so every co-owner knows what is theirs."],
+     "when": ["सहमालकांचे हिस्से ठरल्यावर", "सह-मालिकों के हिस्से तय होने पर", "When co-owners agree on their shares"]
+    },
+    {
+     "name": ["मुखत्यारपत्र", "मुख़्तारनामा", "Power of Attorney"],
+     "gets": ["तुम्ही हजर नसतानाही काम पुढे जाते, तुम्ही ठरवलेल्या मर्यादेत.", "आप मौजूद न हों तब भी काम आगे बढ़ता है, आपकी तय की हुई सीमा में।", "Work moves ahead when you cannot be there, within limits you set."],
+     "when": ["तुम्ही दूर राहता किंवा स्वतः येऊ शकत नाही तेव्हा", "आप दूर रहते हों या ख़ुद न आ सकें तब", "When you live away or cannot attend yourself"]
+    },
+    {
+     "name": ["प्रतिज्ञापत्र", "शपथ पत्र", "Affidavit"],
+     "gets": ["कार्यालयाला किंवा न्यायालयाला हवे तसे, शपथेवरचे तुमचे निवेदन.", "शपथ पर आपका बयान, जैसा कार्यालय या अदालत को चाहिए।", "Your statement on oath, worded the way the office or court needs it."],
+     "when": ["कार्यालय, बँक किंवा न्यायालयाने मागितल्यावर", "कार्यालय, बैंक या अदालत के माँगने पर", "When an office, bank or court asks for one"]
+    }
+   ],
+   "docs": [
+    [
+     "मालमत्तेची कागदपत्रे",
+     "कुटुंबातील सदस्यांची नावे आणि नाते",
+     "सही करणाऱ्या सर्वांचे आधार आणि पॅन कार्ड",
+     "लागू असल्यास मृत्यू दाखला आणि वारस कागदपत्रे"
+    ],
+    [
+     "संपत्ति के काग़ज़ात",
+     "परिवार के सदस्यों के नाम और रिश्ता",
+     "हस्ताक्षर करने वाले सभी लोगों के आधार और पैन कार्ड",
+     "लागू हो तो मृत्यु प्रमाण पत्र और वारिस के काग़ज़ात"
+    ],
+    [
+     "Property papers",
+     "Names of family members and how they are related",
+     "Aadhaar and PAN cards of everyone signing",
+     "Death certificate and heirship papers, if they apply"
+    ]
+   ],
+   "risks": [
+    [
+     ["सिद्ध न होणारी तोंडी वाटणी", "साबित न होने वाला मौखिक बँटवारा", "A spoken division nobody can prove"],
+     ["आज भावंडे मान्य करतात. उद्या त्यांची मुले मान्य करतीलच असे नाही.", "आज भाई-बहन मानते हैं। कल उनके बच्चे मानें, यह ज़रूरी नहीं।", "Brothers and sisters may agree today. Their children may not."]
+    ],
+    [
+     ["राहून गेलेले नाव", "छूटा हुआ नाम", "A name left out"],
+     ["एक वारस सुटला तरी संपूर्ण वाटणीवर प्रश्न उभा राहू शकतो.", "एक वारिस छूट जाए, तो पूरे बँटवारे पर सवाल उठ सकता है।", "If one heir is missed, the whole division can be questioned."]
+    ],
+    [
+     ["गरजेपेक्षा जास्त अधिकार", "ज़रूरत से ज़्यादा अधिकार", "More power than you meant to give"],
+     ["मुखत्यारपत्रात कोणते काम, कोणती मालमत्ता आणि कधीपर्यंत, हे स्पष्ट लिहा.", "मुख़्तारनामे में कौन सा काम, कौन सी संपत्ति और कब तक, साफ़ लिखें।", "A power of attorney should say which work, which property and until when."]
+    ]
+   ],
+   "steps": [
+    [
+     ["कुटुंब आणि मालमत्ता लिहा", "परिवार और संपत्ति लिखें", "List the family and property"],
+     ["कोणाचे काय नाते आणि कोणत्या मालमत्ता.", "किसका क्या रिश्ता और कौन सी संपत्तियाँ।", "Who is related to whom, and which properties are involved."]
+    ],
+    [
+     ["हिस्से समजून घ्या", "हिस्से समझें", "Understand the shares"],
+     ["आकडे ठरवण्यापूर्वी प्रत्येकाचा कायदेशीर हिस्सा सांगितला जातो.", "आँकड़े तय करने से पहले हर एक का क़ानूनी हिस्सा बताया जाता है।", "Each person’s legal share is explained before numbers are fixed."]
+    ],
+    [
+     ["सर्वांनी मसुदा वाचा", "सब मसौदा पढ़ें", "Everyone reads the draft"],
+     ["सही करण्यापूर्वी प्रत्येकाचे बदल घेतले जातात.", "हस्ताक्षर से पहले सबके बदलाव लिए जाते हैं।", "Changes from each person are taken before anyone signs."]
+    ],
+    [
+     ["सह्या आणि नोंदणी", "हस्ताक्षर और पंजीकरण", "Signing and registration"],
+     ["कायद्याने गरज असेल तेथे दस्त मुद्रांकित आणि नोंदणीकृत होतो.", "क़ानूनन ज़रूरी हो तो दस्तावेज़ पर स्टाम्प और पंजीकरण होता है।", "The deed is stamped, and registered where the law requires it."]
+    ]
+   ],
+   "time": ["सर्वांचे एकमत किती लवकर होते आणि सर्वजण कधी हजर राहू शकतात, यावर वेळ ठरतो. मुद्रांक शुल्क मालमत्ता आणि दस्ताच्या प्रकारावर अवलंबून असते.", "समय इस पर निर्भर है कि सब कितनी जल्दी सहमत होते हैं और कब साथ आ सकते हैं। स्टाम्प ड्यूटी संपत्ति और दस्तावेज़ के प्रकार पर निर्भर है।", "Time depends mostly on how soon everyone agrees and can be present. Stamp duty depends on the property and the type of document."],
+   "quote": [
+    "He prepared my HUF Deed quickly and professionally. The entire process was smooth, and he provided clear guidance at every step.",
+    "Omkar Tembale"
+   ],
+   "questions": [
+    [
+     ["मुलींना हिस्सा मिळतो का?", "क्या बेटियों को हिस्सा मिलता है?", "Do daughters get a share?"],
+     ["हिंदू वडिलोपार्जित मालमत्तेत मुलीला मुलाइतकाच हक्क आहे. स्वकष्टार्जित मालमत्ता आणि इतर धर्मांचे कायदे वेगळे आहेत, म्हणून कागदपत्रे तपासून घ्या.", "हिंदू पैतृक संपत्ति में बेटी का हक़ बेटे के बराबर है। ख़ुद कमाई संपत्ति और दूसरे धर्मों के नियम अलग हैं, इसलिए काग़ज़ात की जाँच करवाएँ।", "In Hindu ancestral property a daughter has the same right as a son. Self-earned property and other personal laws differ, so have your papers checked."]
+    ],
+    [
+     ["एकाने सही करायला नकार दिला तर?", "कोई एक हस्ताक्षर से मना करे तो?", "What if one person refuses to sign?"],
+     ["परस्पर वाटणीपत्राला सर्वांच्या सह्या लागतात. एकमत होत नसेल, तर कोणताही सहमालक दिवाणी न्यायालयात वाटणी मागू शकतो.", "आपसी बँटवारानामे पर सबके हस्ताक्षर चाहिए। सहमति न हो, तो कोई भी सह-मालिक दीवानी अदालत से बँटवारा माँग सकता है।", "A mutual deed needs everyone. If there is no agreement, any co-owner can ask a civil court to divide the property."]
+    ],
+    [
+     ["वाटणीपत्राची नोंदणी लागते का?", "क्या बँटवारानामे का पंजीकरण ज़रूरी है?", "Does a partition deed need registration?"],
+     ["हो. लेखी दस्ताने जमीन, घर किंवा फ्लॅटची वाटणी होत असेल तर नोंदणी लागते.", "हाँ। लिखित दस्तावेज़ से ज़मीन, घर या फ़्लैट बाँटा जा रहा हो तो पंजीकरण ज़रूरी है।", "Yes, when a written deed divides land, a house or a flat."]
+    ],
+    [
+     ["मृत्यूनंतर मुखत्यारपत्र चालू राहते का?", "क्या मृत्यु के बाद मुख़्तारनामा चलता है?", "Does a power of attorney continue after death?"],
+     ["साधारणपणे नाही. ते देणाऱ्या व्यक्तीच्या मृत्यूनंतर संपते. तुमचा दस्त दाखवून खात्री करा.", "आम तौर पर नहीं। देने वाले की मृत्यु पर वह ख़त्म हो जाता है। अपना दस्तावेज़ दिखाकर पक्का करें।", "Generally no. It ends when the person who gave it dies. Show the document to be sure."]
+    ]
+   ],
+   "cta": ["सर्वांचे एकमत आहे? आताच लेखी करा.", "सब सहमत हैं? अभी लिखित में कर लें।", "Does everyone agree? Put it on paper now."]
+  },
+  {
+   "id": "agreements",
+   "situation": ["व्यवहार, करार किंवा तडजोड लेखी करायची आहे.", "लेन-देन, अनुबंध या समझौता लिखित में करना है।", "I need a deal or settlement put in writing."],
+   "outcome": ["उद्या कोणी शब्द फिरवला, तरी ठरलेले तुमच्याकडे लेखी असेल.", "कल कोई बात से मुकर जाए, तब भी तय बातें आपके पास लिखित में होंगी।", "If someone remembers it differently later, you have it in writing."],
+   "lede": ["व्यक्ती आणि व्यवसायांसाठी करारनामे, सामंजस्य करार, तडजोडपत्रे आणि हमीपत्रे. दोन्ही पक्षांना समजतील अशा शब्दांत.", "लोगों और व्यवसायों के लिए अनुबंध, समझौता ज्ञापन, समझौता पत्र और गारंटी बॉन्ड। ऐसे शब्दों में जो दोनों पक्ष समझें।", "Contracts, MoUs, settlement deeds and bonds for people and businesses, in words both sides understand."],
+   "items": [
+    {
+     "name": ["करारनामा", "अनुबंध", "Agreement / Contract"],
+     "gets": ["कोणी काय, कधीपर्यंत करायचे आणि न केल्यास काय, हे आधीच ठरते.", "किसे क्या, कब तक करना है और न करने पर क्या होगा, यह पहले से तय रहता है।", "Each side knows what to do, by when, and what happens if they do not."],
+     "when": ["काम सुरू होण्यापूर्वी किंवा पैसे देण्यापूर्वी", "काम शुरू होने या पैसे देने से पहले", "Before work starts or money is paid"]
+    },
+    {
+     "name": ["सामंजस्य करार", "समझौता ज्ञापन", "Memorandum of Understanding"],
+     "gets": ["अंतिम करारापूर्वी ठरलेल्या गोष्टी नोंदवलेल्या राहतात.", "अंतिम अनुबंध से पहले तय हुई बातें दर्ज रहती हैं।", "What is agreed so far stays on record until the final contract."],
+     "when": ["मुख्य मुद्दे ठरले, पण तपशील बाकी असताना", "मुख्य बातें तय हों, पर ब्योरा बाक़ी हो तब", "When the main points are agreed but details remain"]
+    },
+    {
+     "name": ["तडजोडपत्र", "समझौता पत्र", "Settlement Deed"],
+     "gets": ["दोन्ही पक्षांनी सही केलेल्या अटींवर वाद मिटतो.", "दोनों पक्षों के हस्ताक्षर वाली शर्तों पर विवाद ख़त्म होता है।", "The dispute ends on terms both sides have signed."],
+     "when": ["दोन्ही पक्षांना वाद संपवायचा असताना", "दोनों पक्ष विवाद ख़त्म करना चाहें तब", "When both sides want to end a dispute"]
+    },
+    {
+     "name": ["हमीपत्र", "क्षतिपूर्ति या गारंटी बॉन्ड", "Indemnity / Guarantee Bond"],
+     "gets": ["नुकसान किंवा थकबाकी झाली, तर हातात लेखी हमी असते.", "नुक़सान या बक़ाया हो तो हाथ में लिखित गारंटी रहती है।", "If there is a loss or unpaid amount, you hold a written promise to cover it."],
+     "when": ["संभाव्य नुकसान किंवा थकबाकीची हमी हवी असताना", "संभावित नुक़सान या बक़ाया की गारंटी चाहिए तब", "When someone must cover a possible loss or dues"]
+    }
+   ],
+   "docs": [
+    [
+     "दोन्ही पक्षांची नावे आणि पत्ते",
+     "ठरलेल्या अटी, रकमा आणि तारखा",
+     "आधीचा करार किंवा संदेश",
+     "ओळखपत्र किंवा कंपनीची कागदपत्रे"
+    ],
+    [
+     "दोनों पक्षों के नाम और पते",
+     "तय शर्तें, रक़म और तारीख़ें",
+     "पहले का अनुबंध या संदेश",
+     "पहचान पत्र या कंपनी के काग़ज़ात"
+    ],
+    [
+     "Names and addresses of both sides",
+     "Agreed terms, amounts and dates",
+     "Any earlier agreement or messages",
+     "Identity or company papers"
+    ]
+   ],
+   "risks": [
+    [
+     ["विसरलेला शब्द", "भूली हुई बात", "A promise that is forgotten"],
+     ["तारखा, रकमा आणि जबाबदाऱ्या सहीसह लिहिलेल्या असतील तर सिद्ध करणे सोपे जाते.", "तारीख़ें, रक़में और ज़िम्मेदारियाँ हस्ताक्षर के साथ लिखी हों तो साबित करना आसान होता है।", "Dates, amounts and duties are easier to prove when both sides have signed them."]
+    ],
+    [
+     ["न जुळणारा तयार नमुना", "न मिलने वाला तैयार नमूना", "A copied format that does not fit"],
+     ["डाउनलोड केलेल्या करारात तुमच्या व्यवहाराची सर्वांत महत्त्वाची अटच नसू शकते.", "डाउनलोड किए अनुबंध में आपके सौदे की सबसे ज़रूरी शर्त ही छूट सकती है।", "A downloaded agreement may miss the one term your deal depends on."]
+    ],
+    [
+     ["बाहेर पडण्याचा मार्ग नसणे", "बाहर निकलने का रास्ता न होना", "No way out"],
+     ["करार कसा संपेल, काय परत मिळेल आणि वाद कोठे चालेल, हे आताच ठरवा.", "अनुबंध कैसे ख़त्म होगा, क्या वापस मिलेगा और विवाद कहाँ चलेगा, अभी तय करें।", "Decide now how the deal ends, what is returned and where a dispute will be heard."]
+    ]
+   ],
+   "steps": [
+    [
+     ["व्यवहार सांगा", "सौदा बताएँ", "Explain the deal"],
+     ["कोण काय देणार, कधी देणार आणि तुम्हाला कशाची काळजी आहे.", "कौन क्या देगा, कब देगा और आपको किस बात की चिंता है।", "Who gives what, when, and what worries you most."]
+    ],
+    [
+     ["उणिवा समजून घ्या", "कमियाँ समझें", "See the gaps"],
+     ["मसुद्यापूर्वी राहिलेल्या अटी आणि धोके दाखवले जातात.", "मसौदे से पहले छूटी शर्तें और जोखिम बताए जाते हैं।", "Missing terms and risks are pointed out before drafting."]
+    ],
+    [
+     ["मसुदा आणि बदल", "मसौदा और बदलाव", "Draft and changes"],
+     ["तुम्ही वाचता, प्रश्न विचारता आणि दुरुस्त्या होतात.", "आप पढ़ते हैं, सवाल पूछते हैं और सुधार होते हैं।", "You read it, ask questions and have it corrected."]
+    ],
+    [
+     ["सह्या", "हस्ताक्षर", "Signing"],
+     ["योग्य मुद्रांक शुल्क भरले जाते आणि प्रत दोघांकडे राहते.", "सही स्टाम्प ड्यूटी भरी जाती है और कॉपी दोनों के पास रहती है।", "The right stamp duty is paid and each side keeps a signed copy."]
+    ]
+   ],
+   "time": ["छोट्या कराराला कमी वेळ लागतो. जास्त पक्ष किंवा हप्ते असतील तर जास्त. फी कराराची लांबी, मूल्य आणि बदलांवर अवलंबून असते. मसुदा सुरू होण्यापूर्वी विचारून घ्या.", "छोटे अनुबंध में कम समय लगता है। ज़्यादा पक्ष या किस्तें हों तो ज़्यादा। फ़ीस लंबाई, मूल्य और बदलावों पर निर्भर है। मसौदा शुरू होने से पहले पूछ लें।", "A short agreement takes less time than one with many people or payments. The fee depends on length, value and rounds of changes. Ask before drafting starts."],
+   "quote": [
+    "Adv. Mahesh Sonawane completed my agreement process smoothly and delivered all the documents on time, ensuring that my work was not delayed or stopped.",
+    "Dr. Sachin Bhagwat Umbarkar"
+   ],
+   "questions": [
+    [
+     ["साध्या कागदावरचा करार चालतो का?", "क्या सादे काग़ज़ का अनुबंध चलता है?", "Is an agreement on plain paper valid?"],
+     ["तो करार असू शकतो, पण मुद्रांक शुल्क आणि दंड भरेपर्यंत न्यायालय तो पुरावा म्हणून नाकारू शकते.", "वह अनुबंध हो सकता है, पर स्टाम्प ड्यूटी और जुर्माना भरने तक अदालत उसे सबूत मानने से मना कर सकती है।", "It may still be a contract, but a court can refuse it as evidence until stamp duty and penalty are paid."]
+    ],
+    [
+     ["सामंजस्य करार बंधनकारक असतो का?", "क्या समझौता ज्ञापन बाध्यकारी होता है?", "Is an MoU binding?"],
+     ["ते त्यातील शब्दांवर अवलंबून असते. अंतिम वचनासारखे लिहिले असेल तर तो बंधनकारक ठरू शकतो. सही करण्यापूर्वी वाचून घ्या.", "यह उसके शब्दों पर निर्भर है। अंतिम वादे जैसा लिखा हो तो बाध्यकारी हो सकता है। हस्ताक्षर से पहले पढ़वा लें।", "It depends on the words. If it reads like a final promise it can bind you, so have it read before you sign."]
+    ],
+    [
+     ["दुसऱ्याने दिलेला करार तपासून मिळेल का?", "क्या दूसरे का दिया अनुबंध जाँच सकते हैं?", "Can he check an agreement someone gave me?"],
+     ["हो. सही करण्यापूर्वी आणा. सहीपूर्वी बदल सोपे असतात, नंतर अवघड.", "हाँ। हस्ताक्षर से पहले लाएँ। पहले बदलाव आसान होते हैं, बाद में मुश्किल।", "Yes. Bring it before you sign. Changes are simple before signing and hard afterwards."]
+    ]
+   ],
+   "cta": ["सही करायला सांगितले आहे? आधी वकिलाकडून वाचून घ्या.", "हस्ताक्षर करने को कहा गया है? पहले वकील से पढ़वा लें।", "Asked to sign something? Have it read first."]
+  },
+  {
+   "id": "disputes",
+   "situation": ["मला नोटीस आली आहे किंवा माझा वाद सुरू आहे.", "मुझे नोटिस मिला है या मेरा विवाद चल रहा है।", "I have received a notice or am in a dispute."],
+   "outcome": ["मुदतीत उत्तर द्या आणि तुमची बाजू नीट मांडा.", "समय रहते जवाब दें और अपना पक्ष ठीक से रखें।", "Reply in time, with your side properly set out."],
+   "lede": ["नोटीस पाठवणे, उत्तर देणे, दावे, लेखी जबाब, अपील आणि मध्यस्थी. पुढचे पाऊल स्पष्ट करून.", "नोटिस भेजना, जवाब देना, मुक़दमे, लिखित जवाब, अपील और मध्यस्थता। हर अगला क़दम साफ़ करके।", "Notices, replies, civil suits, written statements, appeals and mediation, with each next step made clear."],
+   "items": [
+    {
+     "name": ["नोटीस", "क़ानूनी नोटिस", "Legal Notice"],
+     "gets": ["तुमची मागणी किंवा तुमचे उत्तर स्पष्ट शब्दांत नोंदीवर येते.", "आपकी माँग या आपका जवाब साफ़ शब्दों में दर्ज होता है।", "Your demand, or your reply, is on record in clear words."],
+     "when": ["न्यायालयात जाण्यापूर्वी किंवा नोटीस आल्यावर", "अदालत जाने से पहले या नोटिस मिलने पर", "Before going to court, or when a notice arrives"]
+    },
+    {
+     "name": ["कायदेशीर मत", "क़ानूनी राय", "Legal Opinion"],
+     "gets": ["खटल्यावर खर्च करण्यापूर्वी कायद्यानुसार तुम्ही कुठे आहात ते कळते.", "मुक़दमे पर ख़र्च करने से पहले पता चलता है कि क़ानून के अनुसार आप कहाँ खड़े हैं।", "You know where you stand before you spend on a case."],
+     "when": ["सही करावी, पैसे द्यावे की दावा करावा हे ठरत नसताना", "हस्ताक्षर करें, पैसे दें या मुक़दमा करें, यह तय न हो तब", "When you are unsure whether to sign, pay or sue"]
+    },
+    {
+     "name": ["मध्यस्थी", "मध्यस्थता", "Mediation"],
+     "gets": ["लांबणाऱ्या खटल्याऐवजी चर्चेतून मार्ग काढण्याची संधी.", "लंबे मुक़दमे की जगह बातचीत से हल निकालने का मौक़ा।", "A chance to settle by talking instead of a long court case."],
+     "when": ["दोन्ही पक्ष बोलायला तयार असताना", "दोनों पक्ष बात करने को तैयार हों तब", "When both sides are willing to talk"]
+    },
+    {
+     "name": ["दावा", "दीवानी मुक़दमा", "Civil Suit"],
+     "gets": ["मालमत्ता, पैसे किंवा हक्काबाबतची तुमची मागणी न्यायालयासमोर येते.", "संपत्ति, पैसे या हक़ से जुड़ी आपकी माँग अदालत के सामने आती है।", "Your claim to property, money or a right is put before the court."],
+     "when": ["नोटीस आणि चर्चेने मार्ग निघाला नाही तर", "नोटिस और बातचीत से हल न निकले तब", "When notice and talks have not worked"]
+    },
+    {
+     "name": ["फिर्याद", "शिकायत / वाद-पत्र", "Complaint / Plaint"],
+     "gets": ["काय घडले ते क्रमाने, आधार देणाऱ्या कागदपत्रांसह मांडले जाते.", "क्या हुआ, यह क्रम से और सबूत के काग़ज़ात के साथ रखा जाता है।", "What happened is set out in order, with the papers that support it."],
+     "when": ["झालेला अन्याय न्यायालयासमोर मांडायचा असताना", "हुआ अन्याय अदालत के सामने रखना हो तब", "When a wrong has to be put before a court"]
+    },
+    {
+     "name": ["लेखी जबाब", "लिखित जवाब", "Written Statement"],
+     "gets": ["न्यायालयासमोर फक्त समोरच्याची नाही, तुमचीही बाजू येते.", "अदालत के सामने सिर्फ़ सामने वाले का नहीं, आपका पक्ष भी आता है।", "The court gets your side of the case, not only the other person’s."],
+     "when": ["न्यायालयाचे समन्स मिळाल्यावर", "अदालत का समन मिलने पर", "When you receive a court summons"]
+    },
+    {
+     "name": ["अपील", "अपील", "Appeal"],
+     "gets": ["वरच्या न्यायालयाला निर्णय पुन्हा तपासण्याची विनंती केली जाते.", "ऊपरी अदालत से फ़ैसले पर फिर से विचार करने को कहा जाता है।", "A higher court is asked to look at the decision again."],
+     "when": ["निर्णय तुमच्या विरोधात गेल्यावर", "फ़ैसला आपके ख़िलाफ़ जाने पर", "When a decision goes against you"]
+    }
+   ],
+   "docs": [
+    [
+     "नोटीस किंवा न्यायालयाची कागदपत्रे, पाकिटासह",
+     "करार, बिले आणि पैसे दिल्याचे पुरावे",
+     "संबंधित संदेश आणि ईमेल",
+     "घटनांची तारखेनुसार छोटी यादी"
+    ],
+    [
+     "नोटिस या अदालत के काग़ज़ात, लिफ़ाफ़े के साथ",
+     "अनुबंध, बिल और भुगतान के सबूत",
+     "संबंधित संदेश और ईमेल",
+     "घटनाओं की तारीख़वार छोटी सूची"
+    ],
+    [
+     "The notice or court papers, with the envelope",
+     "Agreements, bills and proof of payment",
+     "Related messages and emails",
+     "A short list of events with dates"
+    ]
+   ],
+   "risks": [
+    [
+     ["निघून गेलेली मुदत", "निकल गई समय-सीमा", "A deadline that passes"],
+     ["न्यायालयाचे समन्स मिळाल्यावर लेखी जबाब साधारणपणे 30 दिवसांत द्यावा लागतो.", "अदालत का समन मिलने पर लिखित जवाब आम तौर पर 30 दिन में देना होता है।", "After a court summons, a written reply is normally due within 30 days."]
+    ],
+    [
+     ["रागात दिलेले उत्तर", "ग़ुस्से में दिया जवाब", "A reply sent in anger"],
+     ["WhatsApp किंवा पत्रातील शब्द नंतर तुमच्याच विरोधात वापरले जाऊ शकतात.", "WhatsApp या चिट्ठी के शब्द बाद में आपके ही ख़िलाफ़ इस्तेमाल हो सकते हैं।", "Words sent on WhatsApp or by letter can be used against you later."]
+    ],
+    [
+     ["हरवलेले पुरावे", "खोए हुए सबूत", "Proof that goes missing"],
+     ["पाकिटे, पावत्या, संदेश आणि फोटो पहिल्या दिवसापासून जपून ठेवा.", "लिफ़ाफ़े, रसीदें, संदेश और फ़ोटो पहले दिन से संभालकर रखें।", "Keep envelopes, receipts, messages and photographs from the first day."]
+    ]
+   ],
+   "steps": [
+    [
+     ["जे आले आहे ते आणा", "जो मिला है, लाएँ", "Bring what you received"],
+     ["नोटीस किंवा समन्स, पाकीट आणि तुमची कागदपत्रे.", "नोटिस या समन, लिफ़ाफ़ा और आपके काग़ज़ात।", "The notice or summons, its envelope and your own papers."]
+    ],
+    [
+     ["तुमची बाजू समजून घ्या", "अपनी स्थिति समझें", "Know where you stand"],
+     ["काय भक्कम आहे, काय कमकुवत आहे आणि लढण्याचा खर्च किती.", "क्या मज़बूत है, क्या कमज़ोर है और लड़ने का ख़र्च कितना।", "What is strong, what is weak and what it may cost to fight."]
+    ],
+    [
+     ["उत्तर किंवा तडजोड", "जवाब या समझौता", "Reply or settle"],
+     ["नोटीस, उत्तर किंवा चर्चेने वाद येथेच मिटू शकतो.", "नोटिस, जवाब या बातचीत से विवाद यहीं सुलझ सकता है।", "A notice, a reply or a discussion may end it here."]
+    ],
+    [
+     ["गरज पडल्यास न्यायालय", "ज़रूरत पड़े तो अदालत", "Court, if needed"],
+     ["दावा किंवा जबाब दाखल होतो आणि पुढची तारीख तुम्हाला कळवली जाते.", "मुक़दमा या जवाब दायर होता है और अगली तारीख़ आपको बताई जाती है।", "The case is filed or answered, and you are told each next date."]
+    ]
+   ],
+   "time": ["नोटीस किंवा उत्तर हे साधारणपणे कमी वेळाचे काम असते. न्यायालयीन प्रकरणाला जास्त वेळ लागतो आणि शेवटची तारीख कोणीही सांगू शकत नाही. न्यायालयीन शुल्क असल्यास ते वेगळे असते.", "नोटिस या जवाब आम तौर पर कम समय का काम है। अदालती मामला लंबा चलता है और आख़िरी तारीख़ कोई नहीं बता सकता। अदालती शुल्क हो तो वह अलग है।", "A notice or reply is usually a short job. A court case takes longer, and nobody can promise an end date. Court fees, if any, are separate from his fee."],
+   "quote": [
+    "The matter was resolved with the due settlement just bcoz his effective drafting skills.",
+    "CS Dhiraj Rathi"
+   ],
+   "questions": [
+    [
+     ["नोटिशीकडे दुर्लक्ष केले तर?", "नोटिस को नज़रअंदाज़ करें तो?", "What if I ignore a legal notice?"],
+     ["समोरची व्यक्ती तरीही न्यायालयात जाऊ शकते आणि तुम्ही उत्तर दिले नाही असे सांगू शकते. उत्तराने तुमची बाजू नोंदीवर येते.", "सामने वाला फिर भी अदालत जा सकता है और कह सकता है कि आपने जवाब नहीं दिया। जवाब से आपका पक्ष दर्ज होता है।", "The other side can still go to court and say you did not respond. A reply puts your version on record."]
+    ],
+    [
+     ["लेखी जबाब किती दिवसांत द्यावा?", "लिखित जवाब कितने दिन में दें?", "How long do I have to file a written statement?"],
+     ["समन्स मिळाल्यापासून साधारणपणे 30 दिवस. योग्य कारण असल्यास न्यायालय 90 दिवसांपर्यंत मुदत देऊ शकते.", "समन मिलने से आम तौर पर 30 दिन। सही कारण हो तो अदालत 90 दिन तक का समय दे सकती है।", "Normally 30 days from receiving the summons. For good reason the court may allow up to 90 days."]
+    ],
+    [
+     ["अपील किती दिवसांत करावे?", "अपील कितने दिन में करें?", "How soon must an appeal be filed?"],
+     ["मुदत कमी असते. न्यायालयानुसार ती बहुतेकदा 30 किंवा 90 दिवस असते. निर्णयाची प्रमाणित प्रत लगेच मागा.", "समय कम होता है। अदालत के अनुसार अक्सर 30 या 90 दिन। फ़ैसले की प्रमाणित कॉपी तुरंत माँगें।", "The time is short, often 30 or 90 days depending on the court. Ask for a certified copy of the decision at once."]
+    ],
+    [
+     ["खटला सुरू असताना तडजोड करता येते का?", "मुक़दमे के दौरान समझौता हो सकता है?", "Can we settle while the case is running?"],
+     ["हो. दोन्ही पक्ष तयार असतील तर तडजोड न्यायालयासमोर नोंदवता येते.", "हाँ। दोनों पक्ष तैयार हों तो समझौता अदालत के सामने दर्ज हो सकता है।", "Yes. If both sides agree, the settlement can be recorded before the court."]
+    ]
+   ],
+   "cta": ["नोटीस आली आहे? उत्तराची मुदत आजच तपासा.", "नोटिस मिला है? जवाब की समय-सीमा आज ही देखें।", "Got a notice? Check the reply deadline today."]
+  },
+  {
+   "id": "bail",
+   "situation": ["घरातील कोणाला अटक झाली आहे किंवा होण्याची भीती आहे.", "घर में किसी की गिरफ़्तारी हुई है या होने का डर है।", "Someone in my family has been arrested, or may be."],
+   "outcome": ["पुढे काय करायचे ते समजून घ्या: अर्ज, कागदपत्रे आणि न्यायालयाची तारीख.", "आगे क्या करना है, समझ लें: अर्ज़ी, काग़ज़ात और अदालत की तारीख़।", "Know what comes next: the application, the papers and the court date."],
+   "lede": ["पुणे आणि पिंपरी-चिंचवडमध्ये जामीन आणि अटकपूर्व जामीन अर्ज. कुटुंबाला प्रत्येक टप्पा समजावून.", "पुणे और पिंपरी-चिंचवड़ में ज़मानत और अग्रिम ज़मानत की अर्ज़ियाँ। परिवार को हर क़दम समझाते हुए।", "Bail and anticipatory bail applications in Pune and Pimpri-Chinchwad, with each step explained to the family."],
+   "items": [
+    {
+     "name": ["जामीन अर्ज", "ज़मानत अर्ज़ी", "Bail Application"],
+     "gets": ["खटला सुरू असताना सुटका मिळावी, यासाठी न्यायालयात अर्ज.", "मुक़दमा चलने के दौरान रिहाई के लिए अदालत में अर्ज़ी।", "The court is asked for release while the case goes on."],
+     "when": ["अटक झाल्यानंतर", "गिरफ़्तारी के बाद", "After an arrest"]
+    },
+    {
+     "name": ["अटकपूर्व जामीन", "अग्रिम ज़मानत", "Anticipatory Bail"],
+     "gets": ["अटक होण्यापूर्वीच न्यायालयाकडे संरक्षण मागितले जाते.", "गिरफ़्तारी से पहले ही अदालत से सुरक्षा माँगी जाती है।", "The court is asked for protection before an arrest happens."],
+     "when": ["अटकेची भीती असताना", "गिरफ़्तारी का डर हो तब", "When an arrest is feared"]
+    }
+   ],
+   "docs": [
+    [
+     "FIR ची प्रत किंवा क्रमांक",
+     "पोलीस ठाण्याचे नाव",
+     "पोलिसांकडून आलेली नोटीस",
+     "आधार कार्ड आणि पुढील तारीख"
+    ],
+    [
+     "FIR की कॉपी या नंबर",
+     "पुलिस थाने का नाम",
+     "पुलिस से मिला नोटिस",
+     "आधार कार्ड और अगली तारीख़"
+    ],
+    [
+     "FIR copy or number",
+     "Name of the police station",
+     "Any notice from the police",
+     "Aadhaar card and the next court date"
+    ]
+   ],
+   "risks": [
+    [
+     ["न वाचता केलेली सही", "बिना पढ़े हस्ताक्षर", "Signing without reading"],
+     ["कोऱ्या कागदावर किंवा न वाचलेल्या जबाबावर सही करू नका.", "कोरे काग़ज़ पर या बिना पढ़े बयान पर हस्ताक्षर न करें।", "Do not sign blank pages or a statement you have not read."]
+    ],
+    [
+     ["व्यक्ती कोठे आहे हे न कळणे", "व्यक्ति कहाँ है, यह न पता होना", "Not knowing where the person is"],
+     ["पोलीस ठाणे, अधिकाऱ्याचे नाव आणि FIR क्रमांक लिहून घ्या.", "पुलिस थाना, अधिकारी का नाम और FIR नंबर लिख लें।", "Note the police station, the officer’s name and the FIR number."]
+    ],
+    [
+     ["वाया गेलेले पहिले तास", "बर्बाद हुए पहले घंटे", "Losing the first hours"],
+     ["अटक झालेल्या व्यक्तीला 24 तासांत दंडाधिकाऱ्यांसमोर हजर करावे लागते. प्रवासाचा वेळ यात धरला जात नाही.", "गिरफ़्तार व्यक्ति को 24 घंटे में मजिस्ट्रेट के सामने पेश करना होता है। सफ़र का समय इसमें नहीं गिना जाता।", "An arrested person must be brought before a magistrate within 24 hours, not counting travel time."]
+    ]
+   ],
+   "steps": [
+    [
+     ["मूळ माहिती द्या", "ज़रूरी जानकारी दें", "Call with the basics"],
+     ["नाव, पोलीस ठाणे, FIR क्रमांक आणि अटक कधी झाली.", "नाम, पुलिस थाना, FIR नंबर और गिरफ़्तारी कब हुई।", "Name, police station, FIR number and time of arrest."]
+    ],
+    [
+     ["कागदपत्रे वाचली जातात", "काग़ज़ात पढ़े जाते हैं", "The papers are read"],
+     ["FIR मधील कलमांवरून अर्ज कोणत्या न्यायालयात करायचा ते ठरते.", "FIR की धाराओं से तय होता है कि अर्ज़ी किस अदालत में जाएगी।", "The sections in the FIR decide which court can hear the application."]
+    ],
+    [
+     ["अर्ज दाखल होतो", "अर्ज़ी दायर होती है", "The application is filed"],
+     ["कारणे, कागदपत्रे आणि जामीनदाराची माहिती न्यायालयासमोर ठेवली जाते.", "कारण, काग़ज़ात और ज़मानतदार की जानकारी अदालत के सामने रखी जाती है।", "Reasons, documents and surety details are put before the court."]
+    ],
+    [
+     ["आदेशानंतर", "आदेश के बाद", "After the order"],
+     ["अटी आणि पुढची तारीख कुटुंबाला समजावून सांगितली जाते.", "शर्तें और अगली तारीख़ परिवार को समझाई जाती है।", "The conditions and the next date are explained to the family."]
+    ]
+   ],
+   "time": ["वेळ गुन्हा, न्यायालय आणि पोलिसांचे म्हणणे कधी दाखल होते यावर अवलंबून असतो. जामीन मिळेलच किंवा अमुक दिवशी मिळेल, असे वचन कोणताही वकील देऊ शकत नाही. फी न्यायालय आणि टप्प्यानुसार ठरते.", "समय अपराध, अदालत और पुलिस का जवाब कब दाख़िल होता है, इस पर निर्भर है। ज़मानत मिलेगी ही या किस दिन मिलेगी, यह वादा कोई वकील नहीं कर सकता। फ़ीस अदालत और चरण के अनुसार तय होती है।", "Time depends on the offence, the court and when the police file their reply. No advocate can promise bail or a date. The fee depends on the court and the stage."],
+   "quote": [
+    "He was professional, knowledgeable, and guided us through every step with patience.",
+    "abhijeet raje"
+   ],
+   "questions": [
+    [
+     ["कुटुंबाने आत्ता काय करावे?", "परिवार अभी क्या करे?", "What can the family do right now?"],
+     ["पोलीस ठाणे आणि FIR क्रमांक शोधा, त्या व्यक्तीचे आधार कार्ड सोबत ठेवा आणि लेखी जबाब देण्यापूर्वी वकिलाशी बोला.", "पुलिस थाना और FIR नंबर पता करें, उस व्यक्ति का आधार कार्ड साथ रखें और लिखित बयान देने से पहले वकील से बात करें।", "Find out the police station and FIR number, carry the person’s Aadhaar card, and speak to an advocate before giving a written statement."]
+    ],
+    [
+     ["अटक झालेल्या व्यक्तीचे हक्क काय?", "गिरफ़्तार व्यक्ति के हक़ क्या हैं?", "What rights does an arrested person have?"],
+     ["अटकेचे कारण जाणून घेणे, नातेवाइकांना कळवणे, वकिलाला भेटणे आणि 24 तासांत दंडाधिकाऱ्यांसमोर हजर होणे.", "गिरफ़्तारी का कारण जानना, रिश्तेदार को ख़बर देना, वकील से मिलना और 24 घंटे में मजिस्ट्रेट के सामने पेश होना।", "To know the reason for arrest, to have a relative told, to meet an advocate and to be brought before a magistrate within 24 hours."]
+    ],
+    [
+     ["अटकपूर्व जामीन कधी मागता येतो?", "अग्रिम ज़मानत कब माँग सकते हैं?", "When can anticipatory bail be sought?"],
+     ["अजामीनपात्र गुन्ह्यात अटकेची भीती असेल आणि अजून अटक झाली नसेल तेव्हा. सत्र न्यायालय किंवा उच्च न्यायालय त्यावर सुनावणी करते.", "ग़ैर-ज़मानती अपराध में गिरफ़्तारी का डर हो और अभी गिरफ़्तारी न हुई हो तब। सत्र न्यायालय या उच्च न्यायालय इसकी सुनवाई करता है।", "When a person fears arrest for a non-bailable offence and has not yet been arrested. A Sessions Court or High Court hears it."]
+    ],
+    [
+     ["जामीन मिळाला म्हणजे खटला संपला का?", "क्या ज़मानत से मुक़दमा ख़त्म हो जाता है?", "Does bail end the case?"],
+     ["नाही. व्यक्तीची अटींवर सुटका होते आणि खटला सुरू राहतो.", "नहीं। व्यक्ति शर्तों पर रिहा होता है और मुक़दमा चलता रहता है।", "No. The person is released on conditions and the case continues."]
+    ]
+   ],
+   "cta": ["पोलीस ठाणे आणि FIR क्रमांक माहीत आहे? फोन करा.", "पुलिस थाना और FIR नंबर पता है? फ़ोन करें।", "Know the police station and FIR number? Call him."]
+  }
+ ],
+ "index": [
+  [
+   ["मालमत्ता आणि भाडे", "संपत्ति और किराया", "Property and renting"],
+   [
+    "Title Search",
+    "Sale Deed",
+    "Mortgage Deed",
+    "Partition Deed",
+    "Document Registration",
+    "Leave and Licence Agreement",
+    "Rent Agreement"
+   ]
+  ],
+  [
+   ["करार आणि दस्त", "अनुबंध और दस्तावेज़", "Agreements and papers"],
+   [
+    "Agreement / Contract",
+    "Memorandum of Understanding",
+    "Settlement Deed",
+    "Indemnity / Guarantee Bond",
+    "Power of Attorney",
+    "Affidavit"
+   ]
+  ],
+  [
+   ["न्यायालयीन कामे", "अदालती काम", "Court matters"],
+   [
+    "Civil Suit",
+    "Complaint / Plaint",
+    "Written Statement",
+    "Appeal",
+    "Bail Application",
+    "Anticipatory Bail"
+   ]
+  ],
+  [
+   ["नोटीस आणि सल्ला", "नोटिस और सलाह", "Notices and advice"],
+   ["Legal Notice", "Legal Opinion", "Mediation"]
+  ]
+ ],
+ "clientResults": [
+  {
+   "h": ["मालमत्ता घेण्यापूर्वी पूर्ण विश्वास", "संपत्ति लेने से पहले पूरा भरोसा", "Confidence before buying property"],
+   "q": "His detailed title search report gave me complete confidence before proceeding with the transaction.",
+   "who": "Pawan Tak"
+  },
+  {
+   "h": ["कराराची कागदपत्रे वेळेवर हातात", "अनुबंध के काग़ज़ात समय पर हाथ में", "Agreement papers in hand, on time"],
+   "q": "Adv. Mahesh Sonawane completed my agreement process smoothly and delivered all the documents on time, ensuring that my work was not delayed or stopped.",
+   "who": "Dr. Sachin Bhagwat Umbarkar"
+  },
+  {
+   "h": ["कराराचा वाद तडजोडीने मिटला", "अनुबंध का विवाद समझौते से सुलझा", "A contract dispute settled"],
+   "q": "The matter was resolved with the due settlement just bcoz his effective drafting skills.",
+   "who": "CS Dhiraj Rathi"
+  },
+  {
+   "h": ["प्रत्येक टप्प्यावर संयमाने मार्गदर्शन", "हर क़दम पर धैर्य से मार्गदर्शन", "Patient guidance at every step"],
+   "q": "He was professional, knowledgeable, and guided us through every step with patience.",
+   "who": "abhijeet raje"
+  }
+ ],
+ "expect": [
+  [
+   ["आधी स्पष्ट उत्तर", "पहले साफ़ जवाब", "A straight answer first"],
+   ["तुमची कागदपत्रे वाचून तुम्ही कुठे आहात ते सांगतात. उत्तर मनासारखे नसले तरीही.", "आपके काग़ज़ात पढ़कर बताते हैं कि आप कहाँ खड़े हैं। जवाब मन का न हो, तब भी।", "He reads your papers and tells you where you stand, even when it is not what you hoped to hear."]
+  ],
+  [
+   ["काम सुरू होण्यापूर्वी फी", "काम शुरू होने से पहले फ़ीस", "The fee before the work"],
+   ["फी किती आणि त्यात काय येते, हे काम सुरू होण्यापूर्वी सांगितले जाते.", "फ़ीस कितनी है और उसमें क्या शामिल है, यह काम शुरू होने से पहले बताया जाता है।", "You are told what it costs and what that covers before anything starts."]
+  ],
+  [
+   ["तुमच्या भाषेत", "आपकी भाषा में", "In your own language"],
+   ["मराठी, हिंदी किंवा इंग्रजीत समजावले जाते, म्हणजे कशावर सही करत आहात ते तुम्हाला कळते.", "मराठी, हिंदी या अंग्रेज़ी में समझाया जाता है, ताकि आप जानें कि किस पर हस्ताक्षर कर रहे हैं।", "Things are explained in Marathi, Hindi or English, so you know what you are signing."]
+  ],
+  [
+   ["कागदपत्रे आणि न्यायालय, दोन्ही", "काग़ज़ात और अदालत, दोनों", "Papers and court, both"],
+   ["दस्त तयार करण्यापासून न्यायालयात बाजू मांडण्यापर्यंत, एकाच वकिलाकडे.", "दस्तावेज़ बनाने से लेकर अदालत में पक्ष रखने तक, एक ही वकील के पास।", "From drafting the document to arguing the matter in court, you deal with one advocate."]
+  ]
+ ],
+ "reviews": [
+  {
+   "who": "Pawan Tak",
+   "meta": "3 reviews",
+   "s": 5,
+   "m": 4,
+   "c": "#8e44ad",
+   "text": "I had an excellent experience with Adv. Mahesh Sonawane for the title search and legal verification of my property. He conducted a thorough search of the property records, carefully verified the ownership history, and explained every legal aspect in a simple and professional manner. His detailed title search report gave me complete confidence before proceeding with the transaction. I truly appreciate his expertise, transparency, and prompt service. I highly recommend Adv. Mahesh Sonawane for property title search, legal due diligence, and real estate documentation."
+  },
+  {
+   "who": "Dr. Sachin Bhagwat Umbarkar",
+   "meta": "Local Guide, 26 reviews",
+   "s": 5,
+   "m": 3,
+   "c": "#1a6e8e",
+   "text": "Adv. Mahesh Sonawane completed my agreement process smoothly and delivered all the documents on time, ensuring that my work was not delayed or stopped. I truly appreciate his prompt service, professionalism, and dedication. Highly recommended for legal and agreement-related work. Genuine person for legal authority work…best practice in pune with minimum cost and advance service trusted person for online agreement as well…"
+  },
+  {
+   "who": "abhijeet raje",
+   "meta": "3 reviews",
+   "s": 5,
+   "m": 5,
+   "c": "#b3541e",
+   "text": "We had a smooth and hassle-free court marriage experience thanks to our lawyer Mr. Mahesh Sonawne . He was professional, knowledgeable, and guided us through every step with patience. His excellent cooperation and prompt support made the entire process stress-free. Highly recommended for anyone looking for reliable legal assistance."
+  },
+  {
+   "who": "CS Dhiraj Rathi",
+   "meta": "5 reviews",
+   "s": 4,
+   "m": 6,
+   "c": "#3b6e2f",
+   "text": "Excellent knowledge and expertise in Land litigation matters.. He had assisted us in preparing a detailed legal notice regarding breach of contract. The matter was resolved with the due settlement just bcoz his effective drafting skills. As it took the time for the drafting matter, otherwise everything went smoothly."
+  },
+  {
+   "who": "Omkar Tembale",
+   "meta": "5 reviews",
+   "s": 5,
+   "m": 6,
+   "c": "#5b4b9a",
+   "text": "Excellent service by Adv. Mahesh Sonawane. He prepared my HUF Deed quickly and professionally. The entire process was smooth, and he provided clear guidance at every step. Highly recommended for legal documentation and HUF-related work."
+  }
+ ],
+ "reviewFor": {
+  "Pawan Tak": ["मालमत्ता पडताळणी", "संपत्ति की जाँच", "title search"],
+  "Dr. Sachin Bhagwat Umbarkar": ["करार", "अनुबंध", "agreement"],
+  "CS Dhiraj Rathi": ["कायदेशीर नोटीस", "क़ानूनी नोटिस", "legal notice"],
+  "abhijeet raje": ["कोर्ट मॅरेज", "कोर्ट मैरिज", "court marriage"],
+  "Omkar Tembale": ["HUF दस्त", "HUF दस्तावेज़", "HUF deed"]
+ },
+ "facts": [
+  [
+   ["नाव", "नाम", "Name"],
+   ["महेश संजय सोनवणे", "महेश संजय सोनवणे", "Mahesh Sanjay Sonawane"]
+  ],
+  [
+   ["शिक्षण", "शिक्षा", "Qualification"],
+   ["B.Com., LL.B.", "B.Com., LL.B.", "B.Com., LL.B."]
+  ],
+  [
+   ["सनद क्रमांक", "सनद नंबर", "Enrolment number"],
+   ["[सनद क्रमांक आणि तारीख]", "[सनद नंबर और तारीख़]", "[Enrolment number and date]"]
+  ],
+  [
+   ["बार कौन्सिल", "बार काउंसिल", "State Bar Council"],
+   ["[बार कौन्सिलचे नाव]", "[बार काउंसिल का नाम]", "[Name of Bar Council]"]
+  ],
+  [
+   ["कामाची क्षेत्रे", "काम के क्षेत्र", "Areas of practice"],
+   ["मालमत्ता, दिवाणी, फौजदारी, दस्तऐवज", "संपत्ति, दीवानी, फ़ौजदारी, दस्तावेज़", "Property, civil, criminal, documentation"]
+  ]
+ ],
+ "questions": [
+  [
+   ["फी किती असते?", "फ़ीस कितनी होती है?", "How much is the fee?"],
+   ["फी कामाचे स्वरूप, तातडी आणि टप्प्यावर अवलंबून असते. काम सुरू करण्यापूर्वी फी आणि कामाची व्याप्ती विचारून घ्या.", "फ़ीस काम के प्रकार, जल्दी और चरण पर निर्भर करती है। काम शुरू होने से पहले फ़ीस और काम का दायरा पूछ लें।", "It depends on the type of work, its urgency and its stage. Ask for the fee and the scope before work begins."]
+  ],
+  [
+   ["मूळ कागदपत्रे आणावी लागतात का?", "क्या असली काग़ज़ात लाने होंगे?", "Do I need to bring originals?"],
+   ["पहिल्या भेटीसाठी स्पष्ट झेरॉक्स प्रती चालतात. मूळ कागदपत्रे सुरक्षित ठेवा आणि मागितल्यावरच आणा.", "पहली मुलाक़ात के लिए साफ़ फ़ोटोकॉपी चलेगी। असली काग़ज़ात संभालकर रखें और माँगने पर ही लाएँ।", "Clear photocopies are fine for the first meeting. Keep the originals safe and bring them only when asked."]
+  ],
+  [
+   ["नोटीस आली तर आधी काय करावे?", "नोटिस मिले तो पहले क्या करें?", "I got a notice. What comes first?"],
+   ["ती मिळाल्याची तारीख लिहा आणि पाकीट जपून ठेवा. उत्तराची मुदत नोटिशीत पहा आणि ती संपण्यापूर्वी सल्ला घ्या.", "मिलने की तारीख़ लिख लें और लिफ़ाफ़ा संभालकर रखें। जवाब की समय-सीमा नोटिस में देखें और उससे पहले सलाह लें।", "Write down the date you received it and keep the envelope. Check the notice for a reply deadline and take advice before it passes."]
+  ],
+  [
+   ["WhatsApp वर कागदपत्रे पाठवू का?", "क्या WhatsApp पर काग़ज़ात भेजूँ?", "Can I send papers on WhatsApp?"],
+   ["आधी फक्त तुमचे काम थोडक्यात लिहा. आधार, पॅन किंवा खासगी कागदपत्रे मागितल्याशिवाय पाठवू नका.", "पहले सिर्फ़ अपना काम संक्षेप में लिखें। आधार, पैन या निजी काग़ज़ात माँगे बिना न भेजें।", "First, just describe your matter in a line or two. Do not send Aadhaar, PAN or private papers until asked."]
+  ],
+  [
+   ["माझी माहिती गुप्त राहील का?", "क्या मेरी जानकारी गोपनीय रहेगी?", "Will my matter stay private?"],
+   ["हो. पक्षकाराने कामासाठी सांगितलेली माहिती गुप्त ठेवणे वकिलांवर कायद्याने बंधनकारक आहे.", "हाँ। काम के लिए मुवक्किल की बताई बातें गोपनीय रखना वकील के लिए क़ानूनन ज़रूरी है।", "Yes. The law requires an advocate to keep what a client tells them for their matter confidential."]
+  ],
+  [
+   ["काम किती दिवसांत होते?", "काम कितने दिन में होता है?", "How long will it take?"],
+   ["दस्त तयार करणे आणि न्यायालयीन प्रकरण यांना लागणारा वेळ वेगळा असतो. तुमची कागदपत्रे पाहिल्यावर अंदाजे वेळ विचारून घ्या.", "दस्तावेज़ बनाने और अदालती मामले में लगने वाला समय अलग होता है। काग़ज़ात दिखाने के बाद अंदाज़न समय पूछ लें।", "Drafting a document and running a court case take very different times. Ask for an estimate once your papers have been seen."]
+  ]
+ ]
+}
