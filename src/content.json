@@ -1,10 +1,15 @@
 {
  "text": {
+  "shortName": ["अ‍ॅड. सोनवणे", "एड. सोनवणे", "Adv. Sonawane"],
+  "menuOpen": ["मेनू उघडा", "मेनू खोलें", "Open menu"],
+  "menuClose": ["मेनू बंद करा", "मेनू बंद करें", "Close menu"],
+  "allServices": ["सर्व 22 सेवा पहा", "सभी 22 सेवाएँ देखें", "See all 22 services"],
+  "prev": ["मागील अभिप्राय", "पिछली समीक्षाएँ", "Previous reviews"],
+  "next": ["पुढील अभिप्राय", "अगली समीक्षाएँ", "Next reviews"],
   "priv": ["तुम्ही येथे लिहिलेले नाव ही वेबसाइट साठवत नाही. तुम्ही फोन, मेसेज किंवा ईमेल केल्यास तुमची माहिती फक्त तुम्हाला उत्तर देण्यासाठी वापरली जाते.", "आप यहाँ जो नाम लिखते हैं, यह वेबसाइट उसे सेव नहीं करती। आप फ़ोन, मैसेज या ईमेल करें तो आपकी जानकारी सिर्फ़ आपको जवाब देने के लिए इस्तेमाल होती है।", "This website does not store the name you type. If you call, message or email, your details are used only to reply to you."],
   "privH": ["गोपनीयता:", "गोपनीयता:", "Privacy:"],
   "navCost": ["वेळ आणि खर्च", "समय और ख़र्च", "Time and cost"],
   "navStep": ["टप्पे", "चरण", "Steps"],
-  "navDo": ["काय करतात", "क्या करते हैं", "What he does"],
   "ctaHome": ["हातात कागद आहे? त्याचा अर्थ विचारा.", "हाथ में काग़ज़ है? उसका मतलब पूछें।", "Got a paper in your hand? Ask what it means."],
   "formNote": ["मेसेज तुमच्या WhatsApp मध्ये उघडेल. पाठवण्यापूर्वी तुम्ही तो बदलू शकता. ही वेबसाइट काहीही साठवत नाही.", "मैसेज आपके WhatsApp में खुलेगा। भेजने से पहले आप उसे बदल सकते हैं। यह वेबसाइट कुछ भी सेव नहीं करती।", "The message opens in your WhatsApp, where you can change it before sending. This website stores nothing."],
   "formGo": ["WhatsApp वर पाठवा", "WhatsApp पर भेजें", "Send on WhatsApp"],

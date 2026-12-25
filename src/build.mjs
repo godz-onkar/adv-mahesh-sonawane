@@ -69,10 +69,23 @@ function page(i, svc, front = false) {
   const link = (s) => `${home}${s.id}/`;
   const avatar = (cls, px) => `<img class="${cls}" src="${root}assets/avatar.webp" alt="${t.name}" width="${px}" height="${px}">`;
 
-  const nav = svc
-    ? [['navDo', 'do'], ['navStep', 'steps'], ['navCost', 'cost'], ['navQ', 'ask'], ['navOffice', 'office']]
-    : [['navWork', 'services'], ...(S.showReviews ? [['navReviews', 'reviews']] : []), ['navAbout', 'about'], ['navQ', 'questions'], ['navOffice', 'office']];
-  const switcher = `<div class="lang" role="group" aria-label="भाषा / Language">${each(LANGS, (l, k) => `<a lang="${l}" hreflang="${l}" data-lang="${l}" href="${root}${l}/${svc ? svc.id + '/' : ''}"${k === i ? ' aria-current="true"' : ''}>${LANG_NAMES[k]}</a>`)}</div>`;
+  // Services drop-down first on every page, then links for the page the reader is on.
+  const links = svc
+    ? [['navStep', '#steps'], ['navCost', '#cost'], ['navQ', '#ask'], ['navOffice', '#office']]
+    : [...(S.showReviews ? [['navReviews', '#reviews']] : []), ['navAbout', '#about'], ['navQ', '#questions'], ['navOffice', '#office']];
+  const nav = `<nav class="nav" id="menu" aria-label="${t.menu}">
+      <div class="drop">
+        <button type="button" class="drop-btn" aria-expanded="false" aria-controls="menu-services">${t.navWork}<svg aria-hidden="true" class="i line" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="drop-panel" id="menu-services">
+          <p class="drop-title">${t.navWork}</p>
+          <ul>${each(C.services, (x, k) => `<li><a href="${link(x)}"${x === svc ? ' aria-current="page"' : ''}><strong>${T(C.topics[k])}</strong><span>${x.items.map((y) => T(y.name)).join(', ')}</span></a></li>`)}</ul>
+          <a class="drop-all" href="${svc ? home : ''}#services">${t.allServices}</a>
+        </div>
+      </div>
+      ${each(links, ([k, href]) => `<a class="nav-link" href="${href}">${t[k]}</a>`)}
+      <div class="menu-actions"><a class="btn dark" ${tel}>${ICON.call}${t.call}</a><a class="btn green" href="${wa(msg)}" data-track="whatsapp">${ICON.wa}${t.wa}</a></div>
+    </nav>`;
+  const switcher = `<div class="lang" role="group" aria-label="भाषा / Language">${each(LANGS, (l, k) => `<a lang="${l}" hreflang="${l}" data-lang="${l}" href="${root}${l}/${svc ? svc.id + '/' : ''}"${k === i ? ' aria-current="true"' : ''}${l === 'en' ? ' aria-label="English"><span class="full">English</span><span class="short">EN</span>' : `>${LANG_NAMES[k]}`}</a>`)}</div>`;
 
   const band = (lineText) => `<div class="band">
     <div><p class="band-line">${lineText}</p><p>${t.hours}</p></div>
@@ -82,12 +95,16 @@ function page(i, svc, front = false) {
     <div><h3 class="q">${T(q[0])}</h3><p>${T(q[1])}</p></div>`)}
   </div>`;
 
-  const hero = `<header id="top" class="hero">
+  const hero = `<header class="topbar">
   <div class="wrap top">
-    <a class="logo" href="${home}">${t.name}</a>
-    <nav class="nav" aria-label="${t.menu}">${each(nav, ([k, id]) => `<a href="#${id}">${t[k]}</a>`)}</nav>
+    <a class="logo" href="${home}" aria-label="${t.name}"><span class="full">${t.name}</span><span class="short">${t.shortName}</span></a>
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="${t.menuOpen}" data-open="${t.menuOpen}" data-close="${t.menuClose}"><svg aria-hidden="true" class="i line" viewBox="0 0 24 24"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="cross" d="M6 6l12 12M18 6L6 18"/></svg></button>
+    ${nav}
+    <a class="top-call" ${tel} aria-label="${t.call}">${ICON.call}<span>${S.phoneShown}</span></a>
     ${switcher}
   </div>
+</header>
+<div class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
       <h1${svc ? ' class="long"' : ''}>${svc ? T(svc.outcome) : t.heroH}</h1>
@@ -107,7 +124,7 @@ function page(i, svc, front = false) {
       <p class="small">${t.formNote}</p>
     </form>
   </div>
-</header>`;
+</div>`;
 
   const reviewCards = `<div class="reviews" tabindex="0" role="region" aria-label="${t.revH}">${each(C.reviews, (r) => `
       <article class="review"><div class="reviewer"><span class="initial" aria-hidden="true" style="background:${r.c}">${esc(r.who.replace('Dr. ', '')[0].toUpperCase())}</span><div><strong>${esc(r.who)}</strong><span>${esc(r.meta)}</span></div></div>
@@ -139,6 +156,7 @@ ${S.showReviews ? `
   </div>
   <div class="google"><h3>${t.revH}</h3><div class="score">${ICON.google}<b>4.9</b><div><span class="stars" role="img" aria-label="4.9 / 5">★★★★★</span><span>${t.revCount}</span></div></div></div>
   ${reviewCards}
+  <div class="scroll-btns"><button type="button" data-scroll="-1" aria-label="${t.prev}"><svg aria-hidden="true" class="i line" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-scroll="1" aria-label="${t.next}"><svg aria-hidden="true" class="i line" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
   <p class="note"><a href="${esc(S.googleReviews)}">${t.revAll}</a><br>${t.revNote}</p>
   ${band(t.ctaHome)}
 </div></section>` : `<div class="wrap">${band(t.ctaHome)}</div>`}
@@ -241,7 +259,7 @@ ${svc ? `
 <script src="${root}assets/site.js?v=${v}" defer></script>
 </body>
 </html>
-`.replace(/\n{3,}/g, '\n\n');
+`.replace(/<a (?![^>]*target=)([^>]*href="https:[^>]*)>/g, '<a $1 target="_blank" rel="noopener">').replace(/\n{3,}/g, '\n\n');
 }
 
 // Readers who already chose Hindi or English go straight there. site.js shows the pop-up to new readers.

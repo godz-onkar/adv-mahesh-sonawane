@@ -15,6 +15,8 @@
     popup.querySelector('[data-lang=mr]').addEventListener('click', stay);
     popup.querySelector('.close').addEventListener('click', stay);
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !popup.hidden) stay(e); });
+    // Someone filling in the enquiry card is happy with this language for now.
+    document.querySelector('[data-form]').addEventListener('focusin', () => { popup.hidden = true; });
   }
 
   // Contact clicks are pushed to dataLayer, ready for Tag Manager. Nothing is sent anywhere on its own.
@@ -25,6 +27,35 @@
     const a = e.target.closest('[data-track]');
     if (a) track(a.dataset.track);
   });
+
+  // Navigation: a drop-down on computers, a full-screen menu on phones and small tablets.
+  const root = document.documentElement;
+  const menuBtn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+  const drop = menu.querySelector('.drop'), dropBtn = menu.querySelector('.drop-btn');
+  const small = window.matchMedia('(max-width: 1099px)');
+  const behind = $$('body > *').filter((el) => !el.matches('.topbar, script'));
+  const setDrop = (open) => dropBtn.setAttribute('aria-expanded', open);
+  const setMenu = (open) => {
+    root.classList.toggle('menu-open', open);
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.setAttribute('aria-label', open ? menuBtn.dataset.close : menuBtn.dataset.open);
+    behind.forEach((el) => { el.inert = open; });
+    if (open) menu.scrollTop = 0;
+  };
+  const isOpen = (b) => b.getAttribute('aria-expanded') === 'true';
+  menuBtn.addEventListener('click', () => setMenu(!isOpen(menuBtn)));
+  dropBtn.addEventListener('click', () => setDrop(!isOpen(dropBtn)));
+  // Any link in the menu closes it. This runs before the browser scrolls to a section.
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) { setMenu(false); setDrop(false); } });
+  document.addEventListener('click', (e) => { if (!drop.contains(e.target)) setDrop(false); });
+  drop.addEventListener('focusout', (e) => { if (e.relatedTarget && !drop.contains(e.relatedTarget)) setDrop(false); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (isOpen(dropBtn)) { setDrop(false); dropBtn.focus(); }
+    if (isOpen(menuBtn)) { setMenu(false); menuBtn.focus(); }
+  });
+  small.addEventListener('change', () => { setMenu(false); setDrop(false); });
+  window.addEventListener('pageshow', () => { setMenu(false); setDrop(false); });
 
   // Situation picker: one panel open at a time, without the page jumping on phones.
   const buttons = $$('.pick > button');
@@ -47,6 +78,30 @@
       more.textContent = open ? more.dataset.less : more.dataset.more;
     });
   });
+
+  // Previous and next buttons for the reviews.
+  const strip = document.querySelector('.reviews');
+  if (strip) {
+    const arrows = $$('[data-scroll]');
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const end = () => strip.scrollWidth - strip.clientWidth;
+    const update = () => {
+      arrows[0].disabled = strip.scrollLeft < 8;
+      arrows[1].disabled = strip.scrollLeft > end() - 8;
+    };
+    // Aim for a card, not a distance, so quick repeated clicks still land on whole cards.
+    let goal = 0;
+    strip.addEventListener('scrollend', () => { goal = strip.scrollLeft; });
+    arrows.forEach((b) => b.addEventListener('click', () => {
+      const step = strip.querySelector('.review').offsetWidth + 16;
+      const from = Math.abs(goal - strip.scrollLeft) <= step ? goal : strip.scrollLeft;
+      goal = Math.min(end(), Math.max(0, (Math.round(from / step) + Number(b.dataset.scroll)) * step));
+      strip.scrollTo({ left: goal, behavior: calm.matches ? 'auto' : 'smooth' });
+    }));
+    strip.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  }
 
   // Enquiry card: writes the WhatsApp message from the chosen matter and name.
   $$('[data-form]').forEach((f) => f.addEventListener('submit', () => {
