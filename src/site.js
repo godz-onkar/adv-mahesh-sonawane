@@ -5,18 +5,21 @@
   const remember = (lang) => { try { localStorage.setItem('lang', lang); } catch (e) {} };
   $$('[data-lang]').forEach((a) => a.addEventListener('click', () => remember(a.dataset.lang)));
 
-  // Language pop-up on the main address. It never blocks the page: choosing Marathi or closing it just hides it.
+  // Language pop-up on the main address, for people who have not chosen yet.
+  // Choosing Marathi, closing it, pressing Escape or tapping outside all leave them on this Marathi page.
   const popup = document.querySelector('.popup');
-  if (popup) {
+  if (popup && popup.showModal) {
     let chosen = null;
     try { chosen = localStorage.getItem('lang'); } catch (e) {}
-    popup.hidden = Boolean(chosen) && !/choose/.test(location.search);
-    const stay = (e) => { e.preventDefault(); remember('mr'); popup.hidden = true; };
-    popup.querySelector('[data-lang=mr]').addEventListener('click', stay);
-    popup.querySelector('.close').addEventListener('click', stay);
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !popup.hidden) stay(e); });
-    // Someone filling in the enquiry card is happy with this language for now.
-    document.querySelector('[data-form]').addEventListener('focusin', () => { popup.hidden = true; });
+    if (!chosen || /choose/.test(location.search)) popup.showModal();
+    popup.addEventListener('close', () => remember('mr'));
+    popup.querySelector('[data-lang=mr]').addEventListener('click', (e) => { e.preventDefault(); popup.close(); });
+    popup.querySelector('.close').addEventListener('click', () => popup.close());
+    popup.addEventListener('click', (e) => {
+      const box = popup.getBoundingClientRect();
+      const outside = e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom;
+      if (e.target === popup && outside) popup.close();
+    });
   }
 
   // Contact clicks are pushed to dataLayer, ready for Tag Manager. Nothing is sent anywhere on its own.

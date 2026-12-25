@@ -265,11 +265,12 @@ ${svc ? `
 // Readers who already chose Hindi or English go straight there. site.js shows the pop-up to new readers.
 function popup() {
   return `<script>try{var l=localStorage.getItem('lang');if(/^(hi|en)$/.test(l)&&!/choose/.test(location.search))location.replace('./'+l+'/')}catch(e){}</script>
-<div class="popup" role="dialog" aria-labelledby="popup-title" hidden>
-  <p id="popup-title"><span lang="mr">भाषा निवडा</span> <span lang="hi">भाषा चुनें</span> <span lang="en">Choose your language</span></p>
-  <div>${each(LANGS, (l, k) => `<a lang="${l}" data-lang="${l}" href="./${l}/">${LANG_NAMES[k]}</a>`)}</div>
+<dialog class="popup" aria-labelledby="popup-title">
   <button type="button" class="close" aria-label="बंद करा / Close"><svg aria-hidden="true" class="i line" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-</div>
+  <div class="popup-who"><img src="./assets/avatar.webp" alt="" width="72" height="72"><p><strong>${esc(C.text.shortName[0])}</strong> <span lang="en">${esc(C.text.shortName[2])}</span></p></div>
+  <h2 id="popup-title" tabindex="-1" autofocus>${each(C.askLanguage, (q, k) => `<span lang="${LANGS[k]}">${esc(q)}</span> `)}</h2>
+  ${each(LANGS, (l, k) => `<a lang="${l}" data-lang="${l}" href="./${l}/"><strong>${LANG_NAMES[k]}</strong><span>${esc(C.readIn[k])}</span></a>`)}
+</dialog>
 `;
 }
 

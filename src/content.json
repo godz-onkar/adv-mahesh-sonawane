@@ -1,4 +1,6 @@
 {
+ "askLanguage": ["माहिती कोणत्या भाषेत वाचायची आहे?", "जानकारी किस भाषा में पढ़नी है?", "Which language would you like?"],
+ "readIn": ["मराठीत वाचा", "हिंदी में पढ़ें", "Read in English"],
  "text": {
   "shortName": ["अ‍ॅड. सोनवणे", "एड. सोनवणे", "Adv. Sonawane"],
   "menuOpen": ["मेनू उघडा", "मेनू खोलें", "Open menu"],
